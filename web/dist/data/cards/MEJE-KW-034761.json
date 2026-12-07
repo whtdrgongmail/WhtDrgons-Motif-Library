@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-034761",
+  "kind": "keyword",
+  "title": "막힌 퍼즐을 초기 상태로 되돌리기",
+  "original": "Puzzle Reset",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "플레이어의 조작으로 풀이가 막히더라도 방이나 장치를 시작 상태로 복구해 다시 시도할 수 있게 하는 기능이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "필요한 상자를 잘못 옮겼어도 방을 다시 시작하면 처음 배치에서 재도전할 수 있다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "실험의 실패가 게임 전체의 진행 불능으로 이어지지 않게 한다. 방을 나갔다 돌아오거나 재시작 기능을 쓰면 관련 물체와 장치가 초기 배치로 복원된다. 되돌릴 수 있는 범위가 분명하면 플레이어는 영구적인 손해를 두려워하지 않고 규칙을 시험할 수 있다.\n\n초기화가 모든 진행을 지우는지 해당 퍼즐의 상태만 되돌리는지가 사용 경험을 좌우한다. 이미 얻은 정보는 플레이어에게 남으므로 같은 출발점도 두 번째에는 다른 선택을 하게 된다. 적이 다시 나타나는 일반적인 재생성이나 임의 저장 불러오기와 구별하려면, 퍼즐의 재도전을 보장하는 목적과 상태 복구가 중심이어야 한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "실험의 실패가 게임 전체의 진행 불능으로 이어지지 않게 한다. 방을 나갔다 돌아오거나 재시작 기능을 쓰면 관련 물체와 장치가 초기 배치로 복원된다. 되돌릴 수 있는 범위가 분명하면 플레이어는 영구적인 손해를 두려워하지 않고 규칙을 시험할 수 있다.\n\n초기화가 모든 진행을 지우는지 해당 퍼즐의 상태만 되돌리는지가 사용 경험을 좌우한다. 이미 얻은 정보는 플레이어에게 남으므로 같은 출발점도 두 번째에는 다른 선택을 하게 된다. 적이 다시 나타나는 일반적인 재생성이나 임의 저장 불러오기와 구별하려면, 퍼즐의 재도전을 보장하는 목적과 상태 복구가 중심이어야 한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}

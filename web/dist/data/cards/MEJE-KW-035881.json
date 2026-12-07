@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-035881",
+  "kind": "keyword",
+  "title": "전력 질주 여력을 보여 주는 게이지",
+  "original": "Sprint Meter",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "캐릭터가 달리기나 격한 동작을 얼마나 더 지속할 수 있는지 남은 기력을 화면에 표시한다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "전력 질주 눈금이 바닥나면 캐릭터는 잠시 달리는 속도를 늦춰야 한다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "기력 표시는 체력과 별개여서 다치지 않아도 소모될 수 있다. 회복될 틈을 남길지 지금 모두 쓸지 판단하게 하며, 같은 방식이 등반이나 수영에도 적용될 수 있다.",
+    "sections": [
+      [
+        "상세 설명",
+        "기력 표시는 체력과 별개여서 다치지 않아도 소모될 수 있다. 회복될 틈을 남길지 지금 모두 쓸지 판단하게 하며, 같은 방식이 등반이나 수영에도 적용될 수 있다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}

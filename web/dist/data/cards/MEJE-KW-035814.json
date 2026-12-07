@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-035814",
+  "kind": "keyword",
+  "title": "자기 승리보다 플레이어 방해를 우선하는 인공지능",
+  "original": "Spiteful A.I.",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "게임의 자동 조작 인물이 자신에게 불리하더라도 플레이어가 지게 만드는 행동을 우선하는 듯 보이는 설계나 경험이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "경주에서 컴퓨터 참가자가 자신도 뒤처지면서까지 나의 순위만 끌어내리면 규칙이 불공평하게 느껴진다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "다자 경쟁에서는 다른 참가자가 승리를 가져가기 때문에 손해를 감수한 행동이 특히 두드러진다. 인공지능에 실제 감정이 있다는 뜻은 아니다. 어떤 점수나 행동 목표가 주어졌는지와 플레이어가 그 선택을 어떻게 받아들였는지를 나눌 수 있다.",
+    "sections": [
+      [
+        "상세 설명",
+        "다자 경쟁에서는 다른 참가자가 승리를 가져가기 때문에 손해를 감수한 행동이 특히 두드러진다. 인공지능에 실제 감정이 있다는 뜻은 아니다. 어떤 점수나 행동 목표가 주어졌는지와 플레이어가 그 선택을 어떻게 받아들였는지를 나눌 수 있다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}
