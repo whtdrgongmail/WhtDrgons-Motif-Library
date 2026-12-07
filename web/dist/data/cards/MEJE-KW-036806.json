@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-036806",
+  "kind": "keyword",
+  "title": "방어가 높아도 남는 최소 피해",
+  "original": "Scratch Damage",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "게임에서 방어 능력이 아무리 높아져도 적중한 공격이 최소한의 체력 피해를 남기도록 정한 규칙이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "훨씬 강해진 인물이 아주 약한 공격을 받아도 체력이 조금은 줄어든다. 방어력을 높이는 것만으로 모든 적중 피해가 사라지지는 않는다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "피해의 최솟값이 있으면 약한 상대도 반복해서 공격할 때 자원을 조금씩 소모시킨다. 플레이어 역시 위력이 부족한 공격으로 아주 작은 피해를 남길 수 있어 명중 횟수가 의미를 갖는다. 단 한 번도 다치지 않는 목표에서는 작은 손실도 실패이므로 체감하는 부담이 평소보다 커질 수 있다.\n\n[[피해량 감소 규칙]]이 결과를 영까지 줄이는지 일정 값에서 멈추는지에 따라 효과가 달라진다. 최소 피해가 있다고 해서 빗나간 공격이나 완전히 무효인 속성까지 반드시 피해를 준다는 뜻은 아니다. 명중과 면역, 최솟값의 적용 조건을 구분해야 게임의 방어 방식이 분명해진다.",
+    "sections": [
+      [
+        "상세 설명",
+        "피해의 최솟값이 있으면 약한 상대도 반복해서 공격할 때 자원을 조금씩 소모시킨다. 플레이어 역시 위력이 부족한 공격으로 아주 작은 피해를 남길 수 있어 명중 횟수가 의미를 갖는다. 단 한 번도 다치지 않는 목표에서는 작은 손실도 실패이므로 체감하는 부담이 평소보다 커질 수 있다.\n\n[[피해량 감소 규칙]]이 결과를 영까지 줄이는지 일정 값에서 멈추는지에 따라 효과가 달라진다. 최소 피해가 있다고 해서 빗나간 공격이나 완전히 무효인 속성까지 반드시 피해를 준다는 뜻은 아니다. 명중과 면역, 최솟값의 적용 조건을 구분해야 게임의 방어 방식이 분명해진다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}

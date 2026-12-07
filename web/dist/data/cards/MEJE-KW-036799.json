@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-036799",
+  "kind": "keyword",
+  "title": "점수에 배율을 적용하기",
+  "original": "Score Multiplier",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "게임에서 어떤 행동의 기본 점수에 정해진 배수를 곱하여 획득 점수를 늘리는 보상 규칙이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "같은 행동을 해도 배율이 두 배라면 점수도 두 배가 된다. 높은 배율을 얻고 잃지 않는 일이 별도의 플레이 목표가 된다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "배율이 올라가는 조건과 사라지는 조건은 점수를 얻는 행동의 가치에 영향을 준다. 플레이어는 높은 배율을 유지할 수 있는 안전한 행동과 더 큰 점수를 노리는 위험한 행동 사이에서 판단한다. 배율을 화면과 소리로 분명하게 알리면 같은 구간을 다시 플레이할 때 기록을 개선할 지점도 읽기 쉬워진다.\n\n배율은 정수뿐 아니라 소수나 증가율로 표현할 수 있다. 여러 효과를 동시에 받는 경우 합치는 방법은 게임마다 정해야 하며, 곱셈으로 중첩하는 규칙이라면 두 배와 다섯 배가 열 배가 된다. [[점수마다 주어지는 보너스]]는 일정 점수에 도달한 뒤 보상을 지급하는 방식이므로 각 행동의 점수를 바꾸는 배율과 구별한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "배율이 올라가는 조건과 사라지는 조건은 점수를 얻는 행동의 가치에 영향을 준다. 플레이어는 높은 배율을 유지할 수 있는 안전한 행동과 더 큰 점수를 노리는 위험한 행동 사이에서 판단한다. 배율을 화면과 소리로 분명하게 알리면 같은 구간을 다시 플레이할 때 기록을 개선할 지점도 읽기 쉬워진다.\n\n배율은 정수뿐 아니라 소수나 증가율로 표현할 수 있다. 여러 효과를 동시에 받는 경우 합치는 방법은 게임마다 정해야 하며, 곱셈으로 중첩하는 규칙이라면 두 배와 다섯 배가 열 배가 된다. [[점수마다 주어지는 보너스]]는 일정 점수에 도달한 뒤 보상을 지급하는 방식이므로 각 행동의 점수를 바꾸는 배율과 구별한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}

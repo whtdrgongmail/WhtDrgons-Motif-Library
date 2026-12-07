@@ -1,0 +1,48 @@
+{
+  "id": "MEJE-KW-037155",
+  "kind": "keyword",
+  "title": "개별 체력을 하나의 합산 막대로 표시하기",
+  "original": "Aggregated Life-Meter Display",
+  "original_basis": "editorial_english_label",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "여러 적이나 부위의 체력은 따로 관리하면서 화면에서는 전체 진행량을 하나의 큰 막대로 보여 주는 표시 방식이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "체력 막대는 하나지만 실제로는 적이나 부위를 각각 쓰러뜨려야 한다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "여러 수치를 한 화면에 펼치지 않고 전체 전투가 얼마나 남았는지 요약한다. 개별 대상이 무너지면서 공통 표시가 줄어들면 관객은 남은 집단의 규모를 쉽게 파악할 수 있다. 거대한 적의 여러 파괴 부위를 상대할 때도 같은 표시 구조를 사용할 수 있다.\n\n[[여러 캐릭터가 하나의 체력을 공유하기]]와 달리 개별 생존 판정이 남아 있다. 따라서 같은 대상만 공격해서 전부 쓰러뜨릴 수 있는지와 각 대상을 따로 처리해야 하는지는 구분해야 한다. 전체 막대와 개별 상태의 관계를 분명하게 보여 주면 표시의 간결함이 전투 규칙의 오해로 이어지는 것을 줄일 수 있다.",
+    "sections": [
+      [
+        "상세 설명",
+        "여러 수치를 한 화면에 펼치지 않고 전체 전투가 얼마나 남았는지 요약한다. 개별 대상이 무너지면서 공통 표시가 줄어들면 관객은 남은 집단의 규모를 쉽게 파악할 수 있다. 거대한 적의 여러 파괴 부위를 상대할 때도 같은 표시 구조를 사용할 수 있다.\n\n[[여러 캐릭터가 하나의 체력을 공유하기]]와 달리 개별 생존 판정이 남아 있다. 따라서 같은 대상만 공격해서 전부 쓰러뜨릴 수 있는지와 각 대상을 따로 처리해야 하는지는 구분해야 한다. 전체 막대와 개별 상태의 관계를 분명하게 보여 주면 표시의 간결함이 전투 규칙의 오해로 이어지는 것을 줄일 수 있다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}

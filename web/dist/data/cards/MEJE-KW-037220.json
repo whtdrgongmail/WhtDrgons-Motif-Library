@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-037220",
+  "kind": "keyword",
+  "title": "이동과 사격 방향을 따로 조작하기",
+  "original": "Twin-Stick Shooter",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "캐릭터의 이동 방향과 발사 방향을 서로 독립적으로 정해 동시에 움직이고 공격하는 슈팅 조작 방식이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "왼쪽으로 피하면서도 오른쪽을 향해 계속 쏠 수 있다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "이동과 조준을 분리하면 적에게 접근하거나 거리를 벌리는 동선과 공격 방향을 별도로 선택할 수 있다. 여러 방향에서 다가오는 적을 상대할 때 어느 쪽을 바라볼지와 어디로 피할지를 동시에 판단하게 한다. 고정된 진행 방향에만 발사하는 방식과 다른 공간 감각을 만든다.\n\n두 개의 물리적 스틱은 이름의 대표적인 입력 형식이지만 기능은 다른 장치로 구현할 수도 있다. 핵심은 이동에 따라 발사 방향이 자동으로 고정되지 않는다는 규칙이다. 게임의 장르 전체보다 입력과 행동의 관계를 가리키므로 같은 공간과 적 배치에서도 조작 방식에 따라 체감이 달라진다.",
+    "sections": [
+      [
+        "상세 설명",
+        "이동과 조준을 분리하면 적에게 접근하거나 거리를 벌리는 동선과 공격 방향을 별도로 선택할 수 있다. 여러 방향에서 다가오는 적을 상대할 때 어느 쪽을 바라볼지와 어디로 피할지를 동시에 판단하게 한다. 고정된 진행 방향에만 발사하는 방식과 다른 공간 감각을 만든다.\n\n두 개의 물리적 스틱은 이름의 대표적인 입력 형식이지만 기능은 다른 장치로 구현할 수도 있다. 핵심은 이동에 따라 발사 방향이 자동으로 고정되지 않는다는 규칙이다. 게임의 장르 전체보다 입력과 행동의 관계를 가리키므로 같은 공간과 적 배치에서도 조작 방식에 따라 체감이 달라진다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}

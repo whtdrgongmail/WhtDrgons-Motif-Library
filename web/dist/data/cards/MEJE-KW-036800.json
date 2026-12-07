@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-036800",
+  "kind": "keyword",
+  "title": "구간 종료 뒤 점수를 합산하는 화면",
+  "original": "Score Screen",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "게임의 한 구간을 마친 뒤 획득 점수와 추가 보상을 항목별로 계산하여 합계나 성과를 보여 주는 화면이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "스테이지를 끝내자 남은 시간과 모은 물건, 추가 목표가 차례대로 점수로 바뀐다. 다음 구간에 가기 전에 이번 플레이의 결과를 확인한다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "완료 자체의 점수와 빠른 진행, 남은 체력, 발견한 비밀 등 서로 다른 성과를 나누어 표시할 수 있다. 어떤 항목을 크게 보상하는지에 따라 플레이어는 게임이 장려하는 행동을 배운다. 합계가 올라가는 연출은 성취감을 만들고 구간 사이의 짧은 휴식도 제공한다.\n\n숫자 대신 시간 기록이나 등급을 정리하는 변형도 있다. 최고 기록이나 기준 기록을 함께 제시하면 다음 시도의 구체적인 목표가 된다. [[게임 종료 결과 화면]]이 한 게임 전체를 마무리하는 결과라면 이 화면은 진행 중 각 구간의 성과를 정산하고 다음 구간으로 이어 주는 기능에 초점을 둔다.",
+    "sections": [
+      [
+        "상세 설명",
+        "완료 자체의 점수와 빠른 진행, 남은 체력, 발견한 비밀 등 서로 다른 성과를 나누어 표시할 수 있다. 어떤 항목을 크게 보상하는지에 따라 플레이어는 게임이 장려하는 행동을 배운다. 합계가 올라가는 연출은 성취감을 만들고 구간 사이의 짧은 휴식도 제공한다.\n\n숫자 대신 시간 기록이나 등급을 정리하는 변형도 있다. 최고 기록이나 기준 기록을 함께 제시하면 다음 시도의 구체적인 목표가 된다. [[게임 종료 결과 화면]]이 한 게임 전체를 마무리하는 결과라면 이 화면은 진행 중 각 구간의 성과를 정산하고 다음 구간으로 이어 주는 기능에 초점을 둔다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}

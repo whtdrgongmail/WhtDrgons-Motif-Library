@@ -1,0 +1,48 @@
+{
+  "id": "MEJE-KW-036582",
+  "kind": "keyword",
+  "title": "저장 파일 수를 제한하기",
+  "original": "Limited Save Slots",
+  "original_basis": "editorial_english_label",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "동시에 보관할 수 있는 진행 기록의 수를 제한하거나 같은 기록을 덮어쓰게 하여 여러 과거 상태의 보존을 막는 규칙이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "새로 저장하려면 이전 기록을 바꿔야 해서 모든 선택의 갈래를 남겨 둘 수 없다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "파일 수의 제한은 저장을 얼마나 자주 하는지와 다른 조건이다. 여러 번 저장해도 이전 상태가 사라지면 플레이어는 어느 선택 이전으로 돌아갈 수 있는지 생각해야 한다. 서로 다른 플레이나 이용자가 같은 설치 환경을 공유할 때도 보관 가능한 기록의 수가 영향을 준다.\n\n저장 횟수를 세어 비용을 부과하는 방식과 구별한다. 제한된 슬롯을 유지하면서 자동 기록이나 중단용 기록을 별도로 제공할 수도 있다. 되돌리기의 범위를 줄이는 목적과 여러 사람의 이용 편의를 어떤 방식으로 함께 다룰지 정해야 한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "파일 수의 제한은 저장을 얼마나 자주 하는지와 다른 조건이다. 여러 번 저장해도 이전 상태가 사라지면 플레이어는 어느 선택 이전으로 돌아갈 수 있는지 생각해야 한다. 서로 다른 플레이나 이용자가 같은 설치 환경을 공유할 때도 보관 가능한 기록의 수가 영향을 준다.\n\n저장 횟수를 세어 비용을 부과하는 방식과 구별한다. 제한된 슬롯을 유지하면서 자동 기록이나 중단용 기록을 별도로 제공할 수도 있다. 되돌리기의 범위를 줄이는 목적과 여러 사람의 이용 편의를 어떤 방식으로 함께 다룰지 정해야 한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}

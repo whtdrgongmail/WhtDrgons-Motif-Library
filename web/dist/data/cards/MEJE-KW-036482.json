@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-036482",
+  "kind": "keyword",
+  "title": "특정 게임 구간에 추가 행동 규칙 부과하기",
+  "original": "Rules of the Game",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "게임의 일부 구간이나 대결에 평소와 다른 행동 금지·의무·유불리 조건을 부과하여 플레이어가 규칙에 맞춰 대응하게 하는 설계다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-07",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "이번 구간에서만 특정 행동을 못 하거나 정해진 조건을 지켜야 해서 평소의 공략을 바꾸는 방식이다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "추가 규칙은 익숙한 능력을 그대로 갖고 있어도 사용할 순서와 선택을 달라지게 한다. 어떤 조건은 행동을 제한하지만, 무작위로 정해진 조건이 오히려 특정 전략을 유리하게 만들 수도 있다. 대회처럼 특별한 규칙이 자연스럽게 제시되는 상황에서 사용하면 구간마다 다른 과제를 만들기 쉽다.\n\n강제 방식은 나누어 볼 수 있다. 게임이 금지된 행동 자체를 허용하지 않을 수도 있고, 행동은 가능하되 위반하면 벌점을 주거나 불이익을 적용할 수도 있다. 환경과 배치를 바꾸는 넓은 [[특수 규칙으로 변주한 게임 구간]] 가운데, 인물이 지켜야 할 행동 조건이 별도로 선언되는 경우에 초점을 둔다.",
+    "sections": [
+      [
+        "상세 설명",
+        "추가 규칙은 익숙한 능력을 그대로 갖고 있어도 사용할 순서와 선택을 달라지게 한다. 어떤 조건은 행동을 제한하지만, 무작위로 정해진 조건이 오히려 특정 전략을 유리하게 만들 수도 있다. 대회처럼 특별한 규칙이 자연스럽게 제시되는 상황에서 사용하면 구간마다 다른 과제를 만들기 쉽다.\n\n강제 방식은 나누어 볼 수 있다. 게임이 금지된 행동 자체를 허용하지 않을 수도 있고, 행동은 가능하되 위반하면 벌점을 주거나 불이익을 적용할 수도 있다. 환경과 배치를 바꾸는 넓은 [[특수 규칙으로 변주한 게임 구간]] 가운데, 인물이 지켜야 할 행동 조건이 별도로 선언되는 경우에 초점을 둔다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-07",
+    "row_version": 2,
+    "replaces_short_fields": true
+  }
+}
