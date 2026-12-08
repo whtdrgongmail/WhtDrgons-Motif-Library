@@ -85,6 +85,7 @@
     const cover = $('.detail-cover-card');
     if (cover) cover.insertAdjacentHTML('beforeend', cardActionsHTML(detailCard.dataset.cardId, heading?.textContent?.trim() || '카드'));
   }
+  const semanticShards = new Map();
   const nextMotif = $('#next-motif[data-card-id][data-total]');
   if (nextMotif) {
     const title = nextMotif.querySelector('h3');
@@ -142,15 +143,42 @@
     const shown = unvisited.slice(0, visible);
     if (!shown.some(item => item.dataset.work === '1')) {
       const work = unvisited.find(item => item.dataset.work === '1');
-      if (work) shown[visible - 1] = work;
+      if (work) {
+        if (shown.length < visible) shown.push(work);
+        else shown[visible - 1] = work;
+      }
     }
     for (const item of choiceItems) {
       item.hidden = !shown.includes(item);
       if (!item.hidden) item.querySelector('button').hidden = false;
     }
-    firstGroup.hidden = shown.length === 0;
-    nextMotif.querySelector('.next-motif-empty').hidden = shown.length > 0;
-    const explorer = shown.length ? setupMotifLinks(nextMotif, shown, visited) : null;
+    const empty = nextMotif.querySelector('.next-motif-empty');
+    empty.hidden = true;
+    firstGroup.querySelector('h3').textContent = '이어 볼 카드';
+    if (!nextMotif.querySelector('.next-motif-current-label')) {
+      const label = document.createElement('p');
+      label.className = 'next-motif-current-label';
+      label.textContent = '현재 카드';
+      title.before(label);
+    }
+    let explorer = null;
+    (async () => {
+      try {
+        const candidates = await semanticCandidates(nextMotif, card.id);
+        const existing = new Set(choiceItems.map(item => item.querySelector('[data-next-card]').dataset.nextCard));
+        for (const candidate of candidates) {
+          if (shown.length >= visible) break;
+          if (candidate.id === card.id || existing.has(candidate.id) || visited.has(candidate.id)) continue;
+          const item = semanticItem(nextMotif, candidate);
+          choices.append(item);
+          shown.push(item);
+          existing.add(candidate.id);
+        }
+      } catch (_) {}
+      firstGroup.hidden = shown.length === 0;
+      empty.hidden = shown.length > 0;
+      if (shown.length) explorer = setupMotifLinks(nextMotif, shown, visited);
+    })();
 
     nextMotif.addEventListener('click', event => {
       const link = event.target.closest('a[data-next-card]');
@@ -184,6 +212,57 @@
         title.focus({preventScroll: true});
       }
     });
+  }
+  function semanticShardNumber(cardId) {
+    let value = 0;
+    for (const char of cardId) value = (Math.imul(value, 31) + char.charCodeAt(0)) >>> 0;
+    return String(value % 256).padStart(3, '0');
+  }
+  async function semanticCandidates(section, cardId) {
+    const shard = semanticShardNumber(cardId);
+    if (!semanticShards.has(shard)) {
+      const base = section.dataset.graphBase.replace(/cards\/$/, 'semantic-neighbors/');
+      semanticShards.set(shard, fetch(`${base}${shard}.json`).then(response => {
+        if (!response.ok) throw new Error('Suggestions unavailable');
+        return response.json();
+      }));
+    }
+    const data = await semanticShards.get(shard);
+    return Array.isArray(data[cardId]) ? data[cardId] : [];
+  }
+  function semanticEdge(candidate) {
+    return {id: candidate.id, title: candidate.title, kind: 'similar', strength: 1, wiki: false,
+      work: false, label: '비슷한 모티프', reason: '설명의 의미가 가까운 탐색 후보입니다.'};
+  }
+  function semanticItem(section, candidate) {
+    const edge = semanticEdge(candidate);
+    const item = document.createElement('li');
+    item.dataset.kind = edge.kind;
+    item.dataset.strength = String(edge.strength);
+    item.dataset.wiki = '0';
+    item.dataset.work = '0';
+    item.dataset.case = '';
+    item.dataset.label = edge.label;
+    item.dataset.reason = edge.reason;
+    const link = document.createElement('a');
+    link.className = 'next-motif-link';
+    link.href = `${section.dataset.cardBase}${edge.id}/index.html#next-motif`;
+    link.dataset.nextCard = edge.id;
+    const open = document.createElement('span');
+    open.setAttribute('aria-hidden', 'true');
+    open.textContent = '[[';
+    const title = document.createElement('strong');
+    title.textContent = edge.title;
+    const close = document.createElement('span');
+    close.setAttribute('aria-hidden', 'true');
+    close.textContent = ']]';
+    link.append(open, title, close);
+    const button = document.createElement('button');
+    button.className = 'next-motif-pick';
+    button.type = 'button';
+    button.textContent = '연결 보기';
+    item.append(link, button);
+    return item;
   }
   function setupMotifLinks(section, choiceItems, visited) {
     const selection = section.querySelector('.next-motif-selection');
@@ -223,6 +302,16 @@
           const cardData = await response.json();
           const data = cardData.next_motif;
           if (cardData.id !== id || data?.build !== section.dataset.build) throw new Error('Card revision changed');
+          const known = new Set(data.links.map(edge => edge.id));
+          try {
+            const similar = await semanticCandidates(section, id);
+            for (const candidate of similar) {
+              if (candidate.id !== id && !known.has(candidate.id)) {
+                data.links.push(semanticEdge(candidate));
+                known.add(candidate.id);
+              }
+            }
+          } catch (_) {}
           return data;
         }).catch(error => {
           cache.delete(id);

@@ -162,6 +162,7 @@ html[data-theme=dark] .meje-brand img{filter:none}
   background: var(--card);
 }
 .next-motif-path { margin: 0 0 6px; font-size: 12px; line-height: 1.6; color: var(--text-muted); }
+.next-motif-current-label { margin: 0 0 7px; color: var(--text-muted); font-size: 12px; font-weight: 700; letter-spacing: .06em; }
 .next-motif-current h3 { margin: 0; font-size: clamp(19px, 2.6vw, 25px); }
 .next-motif-current h3:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
 .next-motif-summary { margin: 7px 0 0; color: var(--text-muted); line-height: 1.75; }
@@ -187,6 +188,7 @@ html[data-theme=dark] .meje-brand img{filter:none}
   background: var(--paper);
 }
 .next-motif-choices li:has(button[aria-expanded=true], button[aria-pressed=true]) { border-color: var(--green); }
+.next-motif-choices li[data-kind="similar"] { border-style: dashed; }
 .next-motif-link {
   display: block;
   min-width: 0;
