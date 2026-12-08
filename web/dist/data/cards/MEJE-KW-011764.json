@@ -32,7 +32,7 @@
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350797.d8409d152ad6047fc.uf8c5b1ae",
+    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
     "definition": "회색과 낮은 채도의 화면이나 외형으로 슬픔, 무기력, 지루함 같은 정서를 나타내는 색채 표현이다.",
     "links": [
       {
@@ -103,6 +103,36 @@
         "reason": "현재 카드의 본문에서 연결한 카드입니다.",
         "strength": 4,
         "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MM-UNSET-000043",
+        "title": "색채",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-012687",
+        "title": "묘지를 감싸는 음울한 날씨",
+        "kind": "related",
+        "label": "함께 읽기",
+        "reason": "관련 카드로 등록된 연결입니다.",
+        "strength": 1,
+        "wiki": false,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-012741",
+        "title": "슬픔을 드러내는 잿빛 비",
+        "kind": "related",
+        "label": "함께 읽기",
+        "reason": "관련 카드로 등록된 연결입니다.",
+        "strength": 1,
+        "wiki": false,
         "work": false
       }
     ]

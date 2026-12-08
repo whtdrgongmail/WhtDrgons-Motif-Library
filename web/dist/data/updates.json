@@ -335,6 +335,18 @@
       "unset_cards_added": "0",
       "commit": "",
       "row_version": "1"
+    },
+    {
+      "release_id": "20261208-24",
+      "published_at": "2026-12-08",
+      "title": "카드 연결 탐색을 최대 20개 제목 링크로 확장",
+      "summary": "카드의 직접 연결을 최대 10개 보여주고, 선택한 카드의 다음 연결을 펼치면 중복을 제외한 제목 링크를 최대 20개까지 탐색할 수 있도록 개선했습니다. 데스크톱에는 연결선을, 모바일에는 읽기 쉬운 목록을 적용했습니다. 새로운 유사도 후보는 검토 자료로 분리하고 공개 관계로 자동 등록하지 않았습니다.",
+      "new_cards": "0",
+      "existing_articles_added": "0",
+      "repeated_paragraphs_removed": "0",
+      "unset_cards_added": "0",
+      "commit": "",
+      "row_version": "1"
     }
   ]
 }

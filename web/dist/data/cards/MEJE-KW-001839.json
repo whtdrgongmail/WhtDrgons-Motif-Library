@@ -32,7 +32,7 @@
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350797.d8409d152ad6047fc.uf8c5b1ae",
+    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
     "definition": "반복 대기나 불필요한 재시도를 줄여 게임 흐름을 매끄럽게 하는 규칙과 인터페이스.",
     "links": [
       {
@@ -103,6 +103,36 @@
         "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
         "strength": 3,
         "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-001802",
+        "title": "큰 도전 전에 요소를 따로 익히는 구간",
+        "kind": "related",
+        "label": "함께 읽기",
+        "reason": "관련 카드로 등록된 연결입니다.",
+        "strength": 1,
+        "wiki": false,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-001848",
+        "title": "가만히 있는 플레이어를 내보내는 규칙",
+        "kind": "related",
+        "label": "함께 읽기",
+        "reason": "관련 카드로 등록된 연결입니다.",
+        "strength": 1,
+        "wiki": false,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-001860",
+        "title": "장시간 플레이를 끊도록 권하는 기능",
+        "kind": "related",
+        "label": "함께 읽기",
+        "reason": "관련 카드로 등록된 연결입니다.",
+        "strength": 1,
+        "wiki": false,
         "work": false
       }
     ]
