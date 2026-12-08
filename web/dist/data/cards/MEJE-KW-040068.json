@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-040068",
+  "kind": "keyword",
+  "title": "화면 끝을 넘으면 반대편으로 이어지는 이동",
+  "original": "Wrap Around",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "게임에서 한쪽 가장자리를 벗어난 대상이 반대쪽 가장자리에서 다시 나타나도록 공간을 연결한 규칙이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-08",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "화면 왼쪽으로 나간 캐릭터가 오른쪽에서 다시 들어온다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "보이는 화면은 한정되어 있어도 이동은 연속된다. 가장자리 가까이 있는 목표가 실제로는 반대편에서 더 가까울 수 있어 플레이어의 거리 판단이 달라진다.\n\n배경 그림만 반복하는 제작 기법과 구별한다. 조작 대상이나 사물이 가장자리의 연결을 실제로 이용해야 한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "보이는 화면은 한정되어 있어도 이동은 연속된다. 가장자리 가까이 있는 목표가 실제로는 반대편에서 더 가까울 수 있어 플레이어의 거리 판단이 달라진다.\n\n배경 그림만 반복하는 제작 기법과 구별한다. 조작 대상이나 사물이 가장자리의 연결을 실제로 이용해야 한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

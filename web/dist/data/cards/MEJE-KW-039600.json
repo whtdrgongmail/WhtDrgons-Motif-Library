@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-039600",
+  "kind": "keyword",
+  "title": "은신 상태를 보여 주는 표시",
+  "original": "Visibility Meter",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "플레이어 캐릭터가 적에게 얼마나 쉽게 보이거나 이미 인지되었는지를 화면으로 알려 주는 인터페이스 요소다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-08",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "지금 얼마나 잘 숨었는지 또는 적이 알아차렸는지를 표시로 확인한다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "빛의 밝기와 소음처럼 은신에 영향을 주는 조건을 나타낼 수도 있고 적의 인지 상태를 직접 보여 줄 수도 있다. 플레이어는 이를 보고 움직임과 위치를 조절하며 들키지 않는 경로를 판단한다.\n\n추격의 강도나 수배 수준을 표시하는 기능과는 현재의 은폐·인지 상태에 초점이 있다는 점에서 다르다. 표시가 어떤 정보를 제공하는지에 따라 안전을 확정하는 수치인지 단지 위험 조건의 안내인지도 구별해야 한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "빛의 밝기와 소음처럼 은신에 영향을 주는 조건을 나타낼 수도 있고 적의 인지 상태를 직접 보여 줄 수도 있다. 플레이어는 이를 보고 움직임과 위치를 조절하며 들키지 않는 경로를 판단한다.\n\n추격의 강도나 수배 수준을 표시하는 기능과는 현재의 은폐·인지 상태에 초점이 있다는 점에서 다르다. 표시가 어떤 정보를 제공하는지에 따라 안전을 확정하는 수치인지 단지 위험 조건의 안내인지도 구별해야 한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

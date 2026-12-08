@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-039036",
+  "kind": "keyword",
+  "title": "턴제 전략과 실시간 전투의 결합",
+  "original": "Turn-Based Strategy, Real Time Combat",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "전략 지도에서는 차례를 나누어 세력과 자원을 운용하고 개별 전투에서는 시간이 연속해서 흐르도록 구성한 게임 방식이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-08",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "큰 지도에서는 한 턴씩 계획하고, 전투가 벌어지면 실시간으로 지휘한다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "이 구조는 장기적인 운영과 현장의 전투에 서로 다른 시간 규칙을 적용한다. 전략 단계에서는 경제, 외교, 병력 배치 등을 차례대로 결정하고, 충돌이 발생하면 병력이 동시에 움직이는 전장으로 넘어간다. 전투에서 생긴 손실과 성과는 다시 전략 단계의 선택에 영향을 준다.\n\n두 방식이 같은 게임에 나열되어 있다는 것보다 단계 사이의 연결이 중요하다. 준비가 전투 조건을 만들고 전투 결과가 다음 계획을 바꾸면서 장기 판단과 즉각적인 지휘를 함께 요구한다. 전투를 자동 계산하는 선택지가 있어도 직접 진행하는 전투의 시간 규칙이 실시간이면 이 결합은 유지된다.",
+    "sections": [
+      [
+        "상세 설명",
+        "이 구조는 장기적인 운영과 현장의 전투에 서로 다른 시간 규칙을 적용한다. 전략 단계에서는 경제, 외교, 병력 배치 등을 차례대로 결정하고, 충돌이 발생하면 병력이 동시에 움직이는 전장으로 넘어간다. 전투에서 생긴 손실과 성과는 다시 전략 단계의 선택에 영향을 준다.\n\n두 방식이 같은 게임에 나열되어 있다는 것보다 단계 사이의 연결이 중요하다. 준비가 전투 조건을 만들고 전투 결과가 다음 계획을 바꾸면서 장기 판단과 즉각적인 지휘를 함께 요구한다. 전투를 자동 계산하는 선택지가 있어도 직접 진행하는 전투의 시간 규칙이 실시간이면 이 결합은 유지된다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

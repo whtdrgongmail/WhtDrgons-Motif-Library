@@ -1,0 +1,58 @@
+{
+  "id": "MEJE-KW-039034",
+  "kind": "keyword",
+  "title": "튜링 테스트",
+  "original": "Turing Test",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F01",
+  "description": {
+    "definition": "평가자가 상대의 외형을 보지 않고 주고받은 대화를 바탕으로 기계와 인간을 구별할 수 있는지 묻는 인공지능 평가의 사고실험이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-08",
+  "row_version": 1,
+  "classification": {
+    "code": "01",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "대화만 보고 상대가 사람인지 기계인지 가려 보는 시험이다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [
+    {
+      "id": "REF-000836",
+      "card_id": "MEJE-KW-039034",
+      "label_ko": "튜링의 「계산 기계와 지능」",
+      "icon_key": "website",
+      "url": "https://www2.cs.sfu.ca/~vaughan/teaching/415/papers/turing1950.html",
+      "description_ko": "대화를 통해 판단하는 모방 게임을 제안한 1950년 논문의 대학 게시본.",
+      "sort_order": 1,
+      "row_version": 1
+    }
+  ],
+  "longform_article": {
+    "text": "앨런 튜링은 기계가 생각할 수 있는가라는 질문을 구체적인 대화 상황으로 바꾸어 살펴보았다. 상대를 직접 보거나 만지는 단서를 차단하고 질문과 답변에 집중하면, 사람처럼 응답하는 능력을 판별의 대상으로 삼을 수 있다. 여기서 비교하는 것은 몸의 형태나 운동 능력이 아니라 대화에서 드러나는 수행이다.\n\n이야기에서는 상대의 정체를 알아내거나 인공 존재를 어떻게 대우할지 논쟁하는 장면에 쓰인다. 사람처럼 말하는 데 성공했다는 사실과 내면의 경험이 있다는 주장은 구별할 필요가 있다. 감정이나 윤리 판단을 별도로 시험하는 [[인공지능 의식 판별 시험]]은 이 문제를 다른 조건으로 변형한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "앨런 튜링은 기계가 생각할 수 있는가라는 질문을 구체적인 대화 상황으로 바꾸어 살펴보았다. 상대를 직접 보거나 만지는 단서를 차단하고 질문과 답변에 집중하면, 사람처럼 응답하는 능력을 판별의 대상으로 삼을 수 있다. 여기서 비교하는 것은 몸의 형태나 운동 능력이 아니라 대화에서 드러나는 수행이다.\n\n이야기에서는 상대의 정체를 알아내거나 인공 존재를 어떻게 대우할지 논쟁하는 장면에 쓰인다. 사람처럼 말하는 데 성공했다는 사실과 내면의 경험이 있다는 주장은 구별할 필요가 있다. 감정이나 윤리 판단을 별도로 시험하는 [[인공지능 의식 판별 시험]]은 이 문제를 다른 조건으로 변형한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

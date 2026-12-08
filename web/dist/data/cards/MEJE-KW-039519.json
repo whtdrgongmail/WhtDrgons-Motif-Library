@@ -1,0 +1,47 @@
+{
+  "id": "MEJE-KW-039519",
+  "kind": "keyword",
+  "title": "게임 무기의 에너지 재충전 속도",
+  "original": "Weapon Recharge Rate",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-F25",
+  "description": {
+    "definition": "게임 무기가 소모한 에너지를 회복해 다시 사용할 수 있게 되는 빠르기를 나타내는 성능이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-08",
+  "row_version": 1,
+  "classification": {
+    "code": "25",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": null,
+  "easy_explanation": {
+    "easy_ko": "쓴 만큼의 에너지가 얼마나 빨리 돌아오는지 비교한다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "longform_article": {
+    "text": "연속 사용으로 줄어든 자원이 회복되는 속도는 공격을 얼마나 자주 이어 갈 수 있는지 정한다. 소모 속도와 회복 속도의 관계에 따라 기다림이 필요하거나 계속 사용할 수 있는 조건이 달라진다.\n\n물리적인 탄창을 바꾸는 동작과 반드시 같은 과정은 아니다. 충전되는 자원이 무엇이고 언제 회복되는지를 확인해야 하며 최대 저장량과 회복 속도도 별개의 값이다.",
+    "sections": [
+      [
+        "상세 설명",
+        "연속 사용으로 줄어든 자원이 회복되는 속도는 공격을 얼마나 자주 이어 갈 수 있는지 정한다. 소모 속도와 회복 속도의 관계에 따라 기다림이 필요하거나 계속 사용할 수 있는 조건이 달라진다.\n\n물리적인 탄창을 바꾸는 동작과 반드시 같은 과정은 아니다. 충전되는 자원이 무엇이고 언제 회복되는지를 확인해야 하며 최대 저장량과 회복 속도도 별개의 값이다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-08",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}
