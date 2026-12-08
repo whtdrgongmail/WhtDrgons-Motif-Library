@@ -39,6 +39,62 @@
   "related_media": [],
   "related_motifs": [],
   "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350797.d8409d152ad6047fc.uf8c5b1ae",
+    "definition": "카드 게임에서 한 참가자가 현재 가지고 있으며 규칙에 따라 사용할 수 있는 카드의 묶음이다.",
+    "links": [
+      {
+        "id": "MM-UNSET-000075",
+        "title": "덱",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 5,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "ML-T02488",
+        "title": "게임",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-027592",
+        "title": "상대의 덱과 손패에 개입하기",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MM-UNSET-000078",
+        "title": "자원 방해",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MM-UNSET-000079",
+        "title": "손패 파괴",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      }
+    ]
+  },
   "longform_article": {
     "text": "손패는 참가자가 당장 선택할 수 있는 행동의 범위를 나타낸다. 다른 사람에게 보이는지, 몇 장까지 들 수 있는지, 언제 새 카드를 뽑는지는 게임마다 다르다. 손패를 줄이는 효과는 지금의 선택을 제한하고, 덱을 바꾸는 효과는 이후의 선택에 영향을 준다.\n\n물리적인 카드를 손에 들지 않는 디지털 게임에서도 같은 기능의 보유 카드 영역을 손패라고 부를 수 있다. 단순히 소유한 모든 카드와 현재 사용할 수 있는 손패는 같지 않다.\n\n이번 차례에 공격 카드 두 장과 방어 카드 한 장을 가지고 있다면 그 세 장이 손패다. 덱 안에 남은 카드는 아직 손패에 포함되지 않는다.",
     "sections": [

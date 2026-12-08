@@ -85,6 +85,266 @@
     const cover = $('.detail-cover-card');
     if (cover) cover.insertAdjacentHTML('beforeend', cardActionsHTML(detailCard.dataset.cardId, heading?.textContent?.trim() || '카드'));
   }
+  const nextMotif = $('#next-motif[data-card-id]');
+  if (nextMotif) {
+    const title = nextMotif.querySelector('h3');
+    const trailNav = nextMotif.querySelector('.next-motif-trail');
+    const trailList = trailNav.querySelector('ol');
+    const choices = nextMotif.querySelector('.next-motif-choices');
+    const choiceItems = [...choices.children];
+    const limit = Number(nextMotif.dataset.trailLimit);
+    const visible = Number(nextMotif.dataset.visible);
+    const card = {id: nextMotif.dataset.cardId, title: title.textContent};
+    const pendingKey = 'meje-next-motif-navigation';
+    const navigation = performance.getEntriesByType('navigation')[0];
+    const state = history.state?.nextMotif || {};
+    let previous = state.previous || [];
+    if (location.hash === '#next-motif' && navigation?.type !== 'back_forward') {
+      try {
+        const pending = JSON.parse(sessionStorage.getItem(pendingKey) || 'null');
+        if (pending?.target === location.pathname) {
+          sessionStorage.removeItem(pendingKey);
+          if (document.referrer && pending.source === new URL(document.referrer).pathname) previous = pending.previous;
+        }
+      } catch (_) {}
+    }
+    previous = (Array.isArray(previous) ? previous : []).filter(entry =>
+      entry && typeof entry.id === 'string' && /^[A-Z0-9_-]+$/.test(entry.id) &&
+      typeof entry.title === 'string' && entry.id !== card.id
+    ).slice(1 - limit);
+    const trail = [...previous, card];
+    const visited = new Set(trail.map(entry => entry.id));
+    function saveNextMotif(focus) {
+      try { history.replaceState({...history.state, nextMotif: {previous, focus}}, ''); } catch (_) {}
+    }
+    saveNextMotif(state.focus);
+
+    if (previous.length) {
+      trail.forEach((entry, index) => {
+        const item = document.createElement('li');
+        if (index === previous.length) {
+          item.textContent = entry.title;
+          item.setAttribute('aria-current', 'step');
+        } else {
+          const link = document.createElement('a');
+          link.href = `${nextMotif.dataset.cardBase}${entry.id}/index.html#next-motif`;
+          link.textContent = entry.title;
+          link.dataset.nextCard = entry.id;
+          link.dataset.trailIndex = String(index);
+          item.append(link);
+        }
+        trailList.append(item);
+      });
+      trailNav.hidden = false;
+    }
+    const unvisited = choiceItems.filter(item => !visited.has(item.querySelector('[data-next-card]').dataset.nextCard));
+    const shown = unvisited.slice(0, visible);
+    if (!shown.some(item => item.dataset.work === '1')) {
+      const work = unvisited.find(item => item.dataset.work === '1');
+      if (work) shown[visible - 1] = work;
+    }
+    for (const item of choiceItems) {
+      item.hidden = !shown.includes(item);
+      if (!item.hidden) item.querySelector('button').hidden = false;
+    }
+    choices.hidden = shown.length === 0;
+    nextMotif.querySelector('.next-motif-empty').hidden = shown.length > 0;
+    nextMotif.querySelector('.next-motif-score-note').hidden = shown.length === 0;
+    if (shown.length) setupMotifGraph(nextMotif, card, shown, visited);
+
+    nextMotif.addEventListener('click', event => {
+      const link = event.target.closest('a[data-next-card]');
+      if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const trailIndex = link.dataset.trailIndex;
+      const previous = trailIndex === undefined ? trail : trail.slice(0, Number(trailIndex));
+      const control = trailIndex !== undefined ? 'trail' : link.closest('.next-motif-selection') ? 'selection' : 'list';
+      saveNextMotif({id: link.dataset.nextCard, control});
+      try {
+        sessionStorage.setItem(pendingKey, JSON.stringify({source: location.pathname, target: link.pathname, previous}));
+      } catch (_) {}
+    });
+    addEventListener('hashchange', () => {
+      if (location.hash === '#next-motif') title.focus({preventScroll: true});
+    });
+    addEventListener('pageshow', event => {
+      if (event.persisted || navigation?.type === 'back_forward') {
+        const focus = history.state?.nextMotif?.focus;
+        if (!focus) return;
+        const matches = [...nextMotif.querySelectorAll('a[data-next-card]')].filter(item =>
+          item.dataset.nextCard === focus.id && !item.closest('[hidden]'));
+        const match = matches.find(item => item.closest(focus.control === 'selection' ? '.next-motif-selection'
+          : focus.control === 'trail' ? '.next-motif-trail' : '.next-motif-choices'));
+        requestAnimationFrame(() => (match || matches[0] || title).focus());
+      } else if (location.hash === '#next-motif') {
+        title.focus({preventScroll: true});
+      }
+    });
+  }
+  function setupMotifGraph(section, card, choiceItems, visited) {
+    const graph = section.querySelector('.next-motif-graph');
+    const nodes = graph.querySelector('.next-motif-nodes');
+    const lines = graph.querySelector('svg');
+    const selection = section.querySelector('.next-motif-selection');
+    const selectionTitle = selection.querySelector('h3');
+    const evidence = selection.querySelector('.next-motif-evidence');
+    const definition = selection.querySelector('.next-motif-definition');
+    const open = selection.querySelector('a');
+    const expand = selection.querySelector('button');
+    const secondGroup = section.querySelector('.next-motif-second');
+    const secondTitle = secondGroup.querySelector('h3');
+    const secondList = secondGroup.querySelector('ul');
+    const cache = new Map();
+    const first = choiceItems.map(item => ({
+      id: item.querySelector('[data-next-card]').dataset.nextCard,
+      title: item.querySelector('strong').firstChild.textContent.trim(),
+      kind: item.dataset.kind,
+      strength: Number(item.dataset.strength),
+      wiki: item.dataset.wiki === '1',
+      case_reason: item.dataset.case,
+      label: item.querySelector('.next-motif-action').textContent,
+      reason: item.querySelector('.next-motif-reason').textContent
+    }));
+    let active = null;
+    let branch = null;
+    let second = [];
+    let available = [];
+    const cardHref = id => `${section.dataset.cardBase}${id}/index.html#next-motif`;
+
+    function fetchCard(id) {
+      if (!cache.has(id)) {
+        cache.set(id, fetch(`${section.dataset.graphBase}${id}.json`).then(async response => {
+          if (!response.ok) throw new Error('Card unavailable');
+          const cardData = await response.json();
+          const data = cardData.next_motif;
+          if (cardData.id !== id || data?.build !== section.dataset.build) throw new Error('Card revision changed');
+          return data;
+        }).catch(error => {
+          cache.delete(id);
+          throw error;
+        }));
+      }
+      return cache.get(id);
+    }
+
+    function pick(button, edge) {
+      button.dataset.motifPick = edge.id;
+      button.setAttribute('aria-pressed', String(active?.id === edge.id));
+      button.setAttribute('aria-label', `${edge.title} · ${edge.label} · 연결 우선순위 ${edge.strength}점`);
+      button.addEventListener('click', () => select(edge));
+    }
+
+    function draw() {
+      lines.replaceChildren();
+      nodes.replaceChildren();
+      const namespace = 'http://www.w3.org/2000/svg';
+      const center = {x: second.length ? 15 : 25, y: 50};
+      const firstX = second.length ? 49 : 75;
+      const yAt = (index, count) => count === 1 ? 50 : 17 + index * 66 / (count - 1);
+      const firstPoints = new Map(first.map((edge, index) => [edge.id, {x: firstX, y: yAt(index, first.length)}]));
+      function drawLine(edge, from, x, y) {
+        const line = document.createElementNS(namespace, 'line');
+        for (const [key, value] of Object.entries({x1: from.x, y1: from.y, x2: x, y2: y})) line.setAttribute(key, value);
+        line.dataset.kind = edge.kind;
+        line.dataset.wiki = String(edge.wiki);
+        line.style.strokeWidth = String(1 + edge.strength * 0.42);
+        lines.append(line);
+      }
+      function drawNode(edge, x, y, from) {
+        if (from) drawLine(edge, from, x, y);
+        const node = document.createElement(from ? 'button' : 'span');
+        node.className = 'next-motif-node';
+        node.style.left = `${x}%`;
+        node.style.top = `${y}%`;
+        const label = document.createElement('span');
+        label.textContent = edge.title;
+        node.append(label);
+        if (from) {
+          node.type = 'button';
+          pick(node, edge);
+        }
+        nodes.append(node);
+      }
+      drawNode(card, center.x, center.y);
+      for (const edge of first) {
+        const point = firstPoints.get(edge.id);
+        drawNode(edge, point.x, point.y, center);
+      }
+      if (branch) second.forEach((child, index) => {
+        const from = firstPoints.get(branch.id);
+        const point = firstPoints.get(child.id);
+        if (point) drawLine(child, from, point.x, point.y);
+        else drawNode(child, 84, yAt(index, second.length), from);
+      });
+      secondList.replaceChildren();
+      for (const edge of second) {
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        button.type = 'button';
+        const caseLabel = edge.case_reason ? ' · 작품 사례' : '';
+        button.textContent = `${edge.title} · ${edge.label}${caseLabel} · ${edge.strength}점`;
+        pick(button, edge);
+        item.append(button);
+        secondList.append(item);
+      }
+      secondTitle.textContent = branch ? `${branch.title}에서 이어지는 연결` : '';
+      secondGroup.hidden = second.length === 0;
+    }
+
+    function updateExpand() {
+      const expanded = branch?.id === active?.id && second.length > 0;
+      expand.hidden = available.length === 0;
+      expand.setAttribute('aria-expanded', String(expanded));
+      expand.textContent = expanded ? '두 번째 연결 접기' : '두 번째 연결 펼치기';
+    }
+
+    async function select(edge) {
+      active = edge;
+      available = [];
+      selectionTitle.textContent = edge.title;
+      const alsoLinked = edge.wiki && !['wiki', 'backlink'].includes(edge.kind) ? ' · 본문 연결도 있음' : '';
+      const caseReason = edge.case_reason ? ` 작품 사례 — ${edge.case_reason}` : '';
+      evidence.textContent = `${edge.label} · 연결 우선순위 ${edge.strength}점${alsoLinked}. ${edge.reason}${caseReason}`;
+      definition.textContent = '요약을 불러오는 중…';
+      open.href = cardHref(edge.id);
+      open.dataset.nextCard = edge.id;
+      selection.hidden = false;
+      for (const button of section.querySelectorAll('[data-motif-pick]')) {
+        button.setAttribute('aria-pressed', String(edge.id === button.dataset.motifPick));
+      }
+      updateExpand();
+      selectionTitle.focus();
+      try {
+        const data = await fetchCard(edge.id);
+        if (active !== edge) return;
+        definition.textContent = data.definition || '등록된 한 줄 정의가 없습니다.';
+        if (first.includes(edge)) {
+          const destinations = data.links.filter(item => !visited.has(item.id))
+            .sort((left, right) => Number(right.wiki) - Number(left.wiki));
+          available = destinations.slice(0, 2);
+          if (!available.some(item => item.work)) {
+            const work = destinations.find(item => item.work);
+            if (work) available[1] = work;
+          }
+          available.sort((left, right) => right.strength - left.strength);
+          updateExpand();
+        }
+      } catch (_) {
+        if (active === edge) definition.textContent = '요약을 불러올 수 없습니다. 카드에서 내용을 확인할 수 있습니다.';
+      }
+    }
+
+    expand.addEventListener('click', () => {
+      const collapse = branch?.id === active.id && second.length > 0;
+      branch = collapse ? null : active;
+      second = collapse ? [] : available;
+      draw();
+      updateExpand();
+    });
+    choiceItems.forEach((item, index) => pick(item.querySelector('button'), first[index]));
+    draw();
+    graph.hidden = false;
+    section.querySelector('.next-motif-graph-key').hidden = false;
+  }
   const input = $('#card-search') || $('#tree-search');
   document.addEventListener('keydown', event => {
     if (event.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && input) {

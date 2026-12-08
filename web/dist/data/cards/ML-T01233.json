@@ -31,6 +31,62 @@
   "related_media": [],
   "related_motifs": [],
   "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350797.d8409d152ad6047fc.uf8c5b1ae",
+    "definition": "자원 고갈 법칙은 마법이나 기술을 사용할 때 에너지·재료 같은 한정된 자원이 줄어들고, 회복이나 보충에도 조건이 따르는 규칙이다.",
+    "links": [
+      {
+        "id": "ML-T01480",
+        "title": "마력 자원",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "ML-T02105",
+        "title": "자원 소비",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "ML-T01229",
+        "title": "비용·제약",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "ML-T01230",
+        "title": "등가교환 법칙",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "ML-T01231",
+        "title": "힘 사용의 대가",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      }
+    ]
+  },
   "longform_article": {
     "text": "능력이나 장치의 사용이 한정된 에너지·재료를 실제로 감소시키고, 보충에도 조건이 있을 때 이 규칙이 성립한다. 수치 표기가 없어도 사용 전후 보유량의 차이가 일관되게 나타나면 확인할 수 있다.\n\n소모량과 보충 경로는 사건의 계획 가능성을 바꾼다. 인물은 현재 사용할 몫과 이후 위기에 남길 몫을 배분하고, 보급이나 희귀 재료 확보를 위해 이동한다. 자원의 바닥은 능력 상실과 협상의 계기가 된다.\n\n잠시 쉬면 회복되는 피로나 재사용 대기시간은 실제 자원 차감과 구별된다. [[자원 소비]]는 지출의 작동을, [[마력 자원]]은 소모되는 자원의 종류를 가리키므로 분석 층위가 다르다.",
     "sections": [

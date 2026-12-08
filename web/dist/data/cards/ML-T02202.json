@@ -31,6 +31,52 @@
   "related_media": [],
   "related_motifs": [],
   "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350797.d8409d152ad6047fc.uf8c5b1ae",
+    "definition": "소개 멘트는 출연자나 곡, 다음 순서를 말로 안내하는 무대 발화다.",
+    "links": [
+      {
+        "id": "ML-T02201",
+        "title": "인사 의식",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MM-CORE-000013",
+        "title": "관객",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "ML-T02200",
+        "title": "등장 의식",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "ML-T02224",
+        "title": "이름 부르기",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      }
+    ]
+  },
   "longform_article": {
     "text": "현재 출연자와 곡, 다음 순서를 관객에게 말로 알려 주는 진행 발화다. 관객이 무엇을 보고 기다릴지 이해하도록 정보를 정리한다.\n\n순서 사이의 준비 시간을 메우거나 새로운 조합의 의미를 설명하는 데 쓰일 수 있다. [[인사 의식]]과 함께 나타나도 정보 안내가 중심이며, 극중 인물이 서로에게 하는 대사와 객석을 향한 진행의 말은 구분한다.",
     "sections": [

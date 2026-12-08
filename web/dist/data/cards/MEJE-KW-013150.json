@@ -31,6 +31,42 @@
   "related_media": [],
   "related_motifs": [],
   "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350797.d8409d152ad6047fc.uf8c5b1ae",
+    "definition": "연속 사용하면 무기가 잠시 작동을 멈추고 기다리기만 하면 다시 정상화되는 단순한 열 관리 규칙이다.",
+    "links": [
+      {
+        "id": "MM-CORE-000005",
+        "title": "규칙",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MM-UNSET-000023",
+        "title": "시간",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-031443",
+        "title": "플라스마 포",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      }
+    ]
+  },
   "longform_article": {
     "text": "계속 쓰면 무기가 과열로 멈추지만 잠시 기다리면 다시 작동한다. 사용량을 영구적으로 줄이는 대신 연속 사용의 간격을 제한하는 게임 규칙이다.\n\n짧게 나누어 쓰면 열이 쌓이는 것을 피할 수 있어 한 번에 얼마나 사용할지 선택하게 한다. 탄약의 수와 달리 기다리는 시간이 자원을 회복시키는 조건이 된다.\n\n실제 과열의 모든 손상을 재현하지 않는다. 탄약의 소모나 영구적인 파손과는 다른 단순화된 관리 방식이다.",
     "sections": [

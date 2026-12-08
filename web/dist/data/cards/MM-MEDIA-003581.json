@@ -48,6 +48,32 @@
       "row_version": 1
     }
   ],
+  "next_motif": {
+    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350797.d8409d152ad6047fc.uf8c5b1ae",
+    "definition": "《2048》은 가브리엘레 치룰리가 만든 웹 브라우저용 숫자 타일 퍼즐 게임이다.",
+    "links": [
+      {
+        "id": "MM-MEDIA-003580",
+        "title": "트리플 타운",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 5,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-027837",
+        "title": "같은 물체를 합쳐 상위 단계로 만들기",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 3,
+        "wiki": true,
+        "work": false
+      }
+    ]
+  },
   "longform_article": {
     "text": "방향키로 판의 모든 타일을 한쪽으로 밀고, 맞닿은 같은 숫자 두 개를 합쳐 두 배의 숫자로 만든다. 최초 공개된 웹판을 이 카드의 기준으로 삼는다.\n\n2와 2가 합쳐져 4가 되고, 4 두 개가 합쳐져 8이 되는 규칙을 반복한다.\n\n[[트리플 타운]]",
     "sections": [

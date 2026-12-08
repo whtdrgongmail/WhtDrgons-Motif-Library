@@ -39,6 +39,42 @@
   "related_media": [],
   "related_motifs": [],
   "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350797.d8409d152ad6047fc.uf8c5b1ae",
+    "definition": "플레이어가 손에 보유할 수 있는 카드 수를 제한하고 초과 시 버리기·드로우 금지 등으로 조절하는 규칙이다.",
+    "links": [
+      {
+        "id": "MM-CORE-000005",
+        "title": "규칙",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MM-CORE-000012",
+        "title": "플레이어",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": false
+      },
+      {
+        "id": "MEJE-KW-001964",
+        "title": "동료 수를 일정 이하로 묶는 규칙",
+        "kind": "related",
+        "label": "함께 읽기",
+        "reason": "관련 카드로 등록된 연결입니다.",
+        "strength": 1,
+        "wiki": false,
+        "work": false
+      }
+    ]
+  },
   "longform_article": {
     "text": "카드를 손에 보유할 수 있는 양에 상한을 두어 선택의 축적을 제한한다. 제한은 카드 획득과 보관 전략을 함께 바꾼다.\n\n초과 즉시 버리거나 차례가 끝날 때 정리하는 등 집행 시점에 따라 일시적인 보유가 달라진다. 상한에 이르면 추가 드로우를 막는 방식도 가능하다.\n\n덱 전체의 크기나 전장에 내려놓을 수 있는 수량과는 관리 대상이 다르다. 효과로 한도가 변할 수 있으므로 기본 상한과 현재 적용값도 구분해야 한다.",
     "sections": [
