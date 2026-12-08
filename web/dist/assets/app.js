@@ -248,15 +248,9 @@
     link.className = 'next-motif-link';
     link.href = `${section.dataset.cardBase}${edge.id}/index.html#next-motif`;
     link.dataset.nextCard = edge.id;
-    const open = document.createElement('span');
-    open.setAttribute('aria-hidden', 'true');
-    open.textContent = '[[';
     const title = document.createElement('strong');
     title.textContent = edge.title;
-    const close = document.createElement('span');
-    close.setAttribute('aria-hidden', 'true');
-    close.textContent = ']]';
-    link.append(open, title, close);
+    link.append(title);
     const button = document.createElement('button');
     button.className = 'next-motif-pick';
     button.type = 'button';
@@ -359,7 +353,7 @@
       link.className = 'next-motif-link';
       link.href = cardHref(edge.id);
       link.dataset.nextCard = edge.id;
-      link.innerHTML = `<span aria-hidden="true">[[</span><strong>${esc(edge.title)}</strong><span aria-hidden="true">]]</span>`;
+      link.innerHTML = `<strong>${esc(edge.title)}</strong>`;
       if (edge.title_hint) {
         const hint = document.createElement('small');
         hint.textContent = edge.title_hint;
