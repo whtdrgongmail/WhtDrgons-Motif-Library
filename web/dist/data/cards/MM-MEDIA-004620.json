@@ -1,0 +1,88 @@
+{
+  "id": "MM-MEDIA-004620",
+  "kind": "work",
+  "title": "아딜하임",
+  "original": "Adylheim",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "주사위 판정보다 글쓰기와 인물 성장을 중시하며 독자적인 저마법 판타지 세계를 함께 만드는 게시판 역할극이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "능력 수치와 승패만으로 진행하지 않고, 참가자가 협의하며 인물의 행동을 글로 이어 간다. 누가 완전히 선하거나 악한지 간단히 나누기 어려운 사회가 배경이다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-010704",
+      "row_version": 1
+    },
+    {
+      "card_id": "MEJE-KW-023294",
+      "row_version": 1
+    }
+  ],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "주사위 판정보다 글쓰기와 인물 성장을 중시하며 독자적인 저마법 판타지 세계를 함께 만드는 게시판 역할극이다.",
+    "links": [
+      {
+        "id": "MEJE-KW-010704",
+        "title": "자유 서사형 역할놀이",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "능력치 판정보다 인물의 선택을 글로 협의하며 저마법 판타지 세계의 사건을 이어 간다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MEJE-KW-023294",
+        "title": "게시글을 주고받으며 진행하는 역할놀이",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "플레이어가 게시한 인물 행동과 상대의 응답을 모아 아딜하임의 장면을 진행한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "몰락한 제국의 잔재에서 갈라진 왕국들과 불안정한 내부 정치가 세계의 기본 구도를 이룬다. 민속적 존재와 마법이 등장하지만, 인물들은 초월적인 전쟁만이 아니라 생계와 지역 공동체의 문제를 겪는다.\n\n인물의 자유로운 개성을 허용하면서도 타인의 행동을 일방적으로 결정하지 못하게 하는 협의가 중요하다. 거친 환경에서도 서로 돕는 공동체가 남아 있어, 도덕적 모호함이 모든 관계의 무의미함으로 이어지지는 않는다.",
+    "sections": [
+      [
+        "상세 설명",
+        "몰락한 제국의 잔재에서 갈라진 왕국들과 불안정한 내부 정치가 세계의 기본 구도를 이룬다. 민속적 존재와 마법이 등장하지만, 인물들은 초월적인 전쟁만이 아니라 생계와 지역 공동체의 문제를 겪는다.\n\n인물의 자유로운 개성을 허용하면서도 타인의 행동을 일방적으로 결정하지 못하게 하는 협의가 중요하다. 거친 환경에서도 서로 돕는 공동체가 남아 있어, 도덕적 모호함이 모든 관계의 무의미함으로 이어지지는 않는다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

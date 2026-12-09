@@ -35,12 +35,19 @@
       "description_ko": "《워해머 40,000》의 오크 전쟁군주는 가장 크고 강하다는 이유로 전사들을 이끌며, 그 힘을 계속 증명하지 못하면 지도권을 빼앗길 수 있다.",
       "spoiler_level": "unreviewed",
       "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-005201",
+      "description_ko": "에이서 토너먼트에서 지배 집단의 전투력이 참가자의 도전을 막고 위계의 근거가 된다. 후속 마을의 능력 외 지도 기준과 구분해 원래 진행에만 연결한다.",
+      "spoiler_level": "none",
+      "row_version": 1
     }
   ],
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
     "definition": "싸움 실력을 통치 자격의 기준으로 삼는 집단 규칙.",
     "links": [
       {
@@ -52,6 +59,16 @@
         "strength": 5,
         "wiki": true,
         "work": false
+      },
+      {
+        "id": "MM-MEDIA-005201",
+        "title": "랜덤 스토리 라이팅",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "에이서 토너먼트에서 지배 집단의 전투력이 참가자의 도전을 막고 위계의 근거가 된다. 후속 마을의 능력 외 지도 기준과 구분해 원래 진행에만 연결한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
       }
     ]
   },

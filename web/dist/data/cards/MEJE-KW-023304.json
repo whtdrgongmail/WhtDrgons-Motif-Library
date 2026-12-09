@@ -29,13 +29,168 @@
     "row_version": 2
   },
   "applied_tags": [],
-  "related_media": [],
+  "related_media": [
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-004624",
+      "description_ko": "인물들이 실험 시설에서 자유롭게 떠날 수 없어 같은 무대의 실험과 관계를 계속 겪는다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-004753",
+      "description_ko": "단원이 된 인물들은 단장의 지배 때문에 자유롭게 떠나기 어려워 같은 서커스의 관계를 지속한다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-004912",
+      "description_ko": "성에 들어간 인물은 정상에 도달하거나 죽는 경우 외에는 바깥으로 나갈 수 없다는 규칙을 공유한다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-005327",
+      "description_ko": "도시 밖으로 나가려 해도 숲의 모든 길이 다시 도시로 이어져 주민을 붙잡는다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-005394",
+      "description_ko": "다른 차원에서 불려 온 인물들이 도시에서 원래 세계로 돌아갈 방법을 찾지 못한 채 상황 변화에 묶인다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-005396",
+      "description_ko": "노웨어에서 바로 귀환할 수 없고 정해진 물품 수집을 수행해야 하며 체류 중 기억도 사라진다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T00163",
+      "work_card_id": "MM-MEDIA-005440",
+      "description_ko": "탑에 입구와 출구가 없으며 인물이 깨어나는 방식으로 배치되어 관리자 아래 계속 살아야 한다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-005463",
+      "description_ko": "학교에 소집된 인물들이 빼앗긴 기억과 귀환 가능성을 얻으려 강제 전투 조건에 묶인다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-005467",
+      "description_ko": "수중 도시의 결계를 유지할 힘으로 불려 온 방문자들은 환대를 받지만 도시를 떠나지 못한다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    }
+  ],
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
     "definition": "인물들이 자발적으로 떠나 버리지 못하도록 장소나 세계의 출입을 제한하여 공동 이야기를 유지하는 설정이다.",
-    "links": []
+    "links": [
+      {
+        "id": "MM-MEDIA-004624",
+        "title": "어 퍼실리티",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "인물들이 실험 시설에서 자유롭게 떠날 수 없어 같은 무대의 실험과 관계를 계속 겪는다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-004753",
+        "title": "시르크 미스티크",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "단원이 된 인물들은 단장의 지배 때문에 자유롭게 떠나기 어려워 같은 서커스의 관계를 지속한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-004912",
+        "title": "플로팅 캐슬",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "성에 들어간 인물은 정상에 도달하거나 죽는 경우 외에는 바깥으로 나갈 수 없다는 규칙을 공유한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-005327",
+        "title": "서바이벌 오브 더 피티스트 미니",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "도시 밖으로 나가려 해도 숲의 모든 길이 다시 도시로 이어져 주민을 붙잡는다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-005394",
+        "title": "로스트 프라이마크 퀘스트",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "다른 차원에서 불려 온 인물들이 도시에서 원래 세계로 돌아갈 방법을 찾지 못한 채 상황 변화에 묶인다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-005396",
+        "title": "매드 사이언티스트 워즈",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "노웨어에서 바로 귀환할 수 없고 정해진 물품 수집을 수행해야 하며 체류 중 기억도 사라진다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-005440",
+        "title": "타워걸즈",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "탑에 입구와 출구가 없으며 인물이 깨어나는 방식으로 배치되어 관리자 아래 계속 살아야 한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-005463",
+        "title": "UNMD: 퍼스트 콘택트",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "학교에 소집된 인물들이 빼앗긴 기억과 귀환 가능성을 얻으려 강제 전투 조건에 묶인다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-005467",
+        "title": "밸루크레",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "수중 도시의 결계를 유지할 힘으로 불려 온 방문자들은 환대를 받지만 도시를 떠나지 못한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
   },
   "longform_article": {
     "text": "인물들이 마음대로 떠날 수 없도록 장소나 세계의 출입을 제한한다. 공동 이야기에 계속 머무르게 하는 장치가 공간의 조건으로 설정된다.\n\n참가자의 체류를 유지하는 일이 제한의 기능이다. 이야기를 그만두고 자리를 벗어나는 선택을 막아 같은 무대에서 관계와 사건을 이어 간다.\n\n통신이 끊긴 추리 현장에만 한정하지 않는다. 장소의 종류보다 인물들이 지속적으로 남아야 한다는 기능이 기준이다.",

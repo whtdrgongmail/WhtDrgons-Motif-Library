@@ -1,0 +1,76 @@
+{
+  "id": "MM-MEDIA-006200",
+  "kind": "work",
+  "title": "젠트릭스",
+  "original": "Zentrix",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02504",
+  "description": {
+    "definition": "슈퍼컴퓨터의 지배를 막으려 과거로 간 공주가 로봇 동료들과 전력원을 차단하는 CG 애니메이션.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.014.005",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "work_form",
+    "parent_relation": "is_a",
+    "allowed_roles": [
+      "medium"
+    ],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "메건은 도시를 빼앗은 인공지능을 멈추기 위해 시간여행을 한다. 기계의 고장으로 몸까지 어려진 채 로봇 제우스와 새로운 친구들의 도움을 받아야 한다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-022009",
+      "row_version": 1
+    }
+  ],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "슈퍼컴퓨터의 지배를 막으려 과거로 간 공주가 로봇 동료들과 전력원을 차단하는 CG 애니메이션.",
+    "links": [
+      {
+        "id": "MEJE-KW-022009",
+        "title": "시간 여행",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "미래의 지배 원인을 없애기 위해 공주가 7년 전으로 직접 이동한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "과거의 원인을 제거하면 미래를 바꿀 수 있다는 목표에, 예상대로 작동하지 않는 시간 이동이 어려움을 보탠다. 어린 몸과 본래의 기억 사이의 차이가 공주의 지위만으로 해결할 수 없는 모험을 만든다.\n\n로봇을 믿을 수 있는지는 전투 능력보다 인간을 보호하는 선택에서 드러난다. 제우스의 충성심과 지배자의 부하 소모 방식이 대비되고, 전력원을 없앤 뒤에도 적이 새 몸으로 버티면서 한 번의 계획으로 끝나지 않는 싸움이 이어진다.",
+    "sections": [
+      [
+        "상세 설명",
+        "과거의 원인을 제거하면 미래를 바꿀 수 있다는 목표에, 예상대로 작동하지 않는 시간 이동이 어려움을 보탠다. 어린 몸과 본래의 기억 사이의 차이가 공주의 지위만으로 해결할 수 없는 모험을 만든다.\n\n로봇을 믿을 수 있는지는 전투 능력보다 인간을 보호하는 선택에서 드러난다. 제우스의 충성심과 지배자의 부하 소모 방식이 대비되고, 전력원을 없앤 뒤에도 적이 새 몸으로 버티면서 한 번의 계획으로 끝나지 않는 싸움이 이어진다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

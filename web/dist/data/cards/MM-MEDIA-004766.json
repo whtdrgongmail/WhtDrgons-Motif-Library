@@ -1,0 +1,74 @@
+{
+  "id": "MM-MEDIA-004766",
+  "kind": "work",
+  "title": "커뮤니케이션",
+  "original": "Communication",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "독자들이 주인공의 머릿속 집단 목소리로 직접 대화하며 선택을 돕는 게시판 퀘스트 계열이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "독자는 인물을 멀리서 조종하는 대신 그 인물에게 조언하고 질문하며 반응을 듣는다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-010605",
+      "row_version": 1
+    }
+  ],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "독자들이 주인공의 머릿속 집단 목소리로 직접 대화하며 선택을 돕는 게시판 퀘스트 계열이다.",
+    "links": [
+      {
+        "id": "MEJE-KW-010605",
+        "title": "게시판 참여형 이야기",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "독자들이 컨센서스라는 극중 조언자로 직접 발언하여 주인공의 다음 행동에 영향을 준다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "컨센서스라는 여러 의식의 집합이 주인공과 대화하는 형태로 참여를 구현한다. 독자들이 아는 원작 정보는 조언의 자원이 되지만 의견이 서로 갈려 혼란을 만들기도 한다.\n\n웜·마법소녀·소환 판타지 등 각 편은 다른 인물에게 이 목소리를 연결한다. 주인공과 독자 사이의 협의 자체가 사건이 되므로 선택의 결과와 조언을 받아들이는 관계를 함께 다룬다.",
+    "sections": [
+      [
+        "상세 설명",
+        "컨센서스라는 여러 의식의 집합이 주인공과 대화하는 형태로 참여를 구현한다. 독자들이 아는 원작 정보는 조언의 자원이 되지만 의견이 서로 갈려 혼란을 만들기도 한다.\n\n웜·마법소녀·소환 판타지 등 각 편은 다른 인물에게 이 목소리를 연결한다. 주인공과 독자 사이의 협의 자체가 사건이 되므로 선택의 결과와 조언을 받아들이는 관계를 함께 다룬다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

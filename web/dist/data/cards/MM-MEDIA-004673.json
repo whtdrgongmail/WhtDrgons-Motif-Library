@@ -1,0 +1,88 @@
+{
+  "id": "MM-MEDIA-004673",
+  "kind": "work",
+  "title": "에이더 시티",
+  "original": "Ather City",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "대규모 폭발로 황폐해진 도시에서 생존자들의 세력 갈등과 탈출을 전개하는 공동 역할극 연작이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "재난 뒤 남은 사람들은 여러 집단으로 갈라져 싸운다. 시간이 지나면서 권력을 다투는 문제보다 도시에서 살아남아 벗어나는 문제가 중요해진다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-017531",
+      "row_version": 1
+    },
+    {
+      "card_id": "MEJE-KW-023294",
+      "row_version": 1
+    }
+  ],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "대규모 폭발로 황폐해진 도시에서 생존자들의 세력 갈등과 탈출을 전개하는 공동 역할극 연작이다.",
+    "links": [
+      {
+        "id": "MEJE-KW-017531",
+        "title": "대재앙 이후의 세계",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "핵 재난 뒤 도시의 권력과 자원을 둘러싼 생존 조건이 사건의 출발점이다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MEJE-KW-023294",
+        "title": "게시글을 주고받으며 진행하는 역할놀이",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "생존 세력을 맡은 참가자들이 게시글로 전투·협상·탈출 시도에 응답한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "폐허가 된 도시는 인물들이 공유하는 생존 조건이다. 파벌 간 경쟁이 시작점이지만 세력이 재편되면서 사건의 초점도 인물의 선택과 협력으로 이동한다.\n\n짧은 행동 교환과 긴 인물 서사가 같은 게시판에서 결합한다. 후속 이야기들이 같은 세계의 변화를 이어받으므로 한 도시의 위기와 연작 전체의 재구성을 구별해 볼 수 있다.",
+    "sections": [
+      [
+        "상세 설명",
+        "폐허가 된 도시는 인물들이 공유하는 생존 조건이다. 파벌 간 경쟁이 시작점이지만 세력이 재편되면서 사건의 초점도 인물의 선택과 협력으로 이동한다.\n\n짧은 행동 교환과 긴 인물 서사가 같은 게시판에서 결합한다. 후속 이야기들이 같은 세계의 변화를 이어받으므로 한 도시의 위기와 연작 전체의 재구성을 구별해 볼 수 있다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "MM-MEDIA-004930",
+  "kind": "work",
+  "title": "글로벌 레이싱 리그",
+  "original": "Global Racing League",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "선수와 엔지니어 팀을 운영하고 자동 경주 결과로 시즌을 이어 가는 게시판 레이싱 시뮬레이션.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "참가자는 팀을 꾸리고, 게임 속 인공지능 차량들이 실제 경기 결과를 만들어 준다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "선수와 엔지니어 팀을 운영하고 자동 경주 결과로 시즌을 이어 가는 게시판 레이싱 시뮬레이션.",
+    "links": []
+  },
+  "longform_article": {
+    "text": "여러 경주 종목과 리그에서 팀의 구성과 차량 선택이 경쟁의 바탕을 이룬다. 경기는 rFactor의 인공지능 주행과 개조 콘텐츠로 시뮬레이션되며, 참가자의 역할은 운전 그 자체보다 팀의 운용에 놓인다.\n\n일정 기간을 한 시즌으로 묶고 드라이버 능력에 따른 등급도 적용한다. 경기 기록이 쌓이면서 허구의 선수와 엔지니어에게 지속적인 경력과 성격이 생긴다.",
+    "sections": [
+      [
+        "상세 설명",
+        "여러 경주 종목과 리그에서 팀의 구성과 차량 선택이 경쟁의 바탕을 이룬다. 경기는 rFactor의 인공지능 주행과 개조 콘텐츠로 시뮬레이션되며, 참가자의 역할은 운전 그 자체보다 팀의 운용에 놓인다.\n\n일정 기간을 한 시즌으로 묶고 드라이버 능력에 따른 등급도 적용한다. 경기 기록이 쌓이면서 허구의 선수와 엔지니어에게 지속적인 경력과 성격이 생긴다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

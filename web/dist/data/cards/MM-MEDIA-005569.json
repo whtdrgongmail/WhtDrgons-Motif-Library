@@ -1,0 +1,87 @@
+{
+  "id": "MM-MEDIA-005569",
+  "kind": "work",
+  "title": "비밀이 있는 상자",
+  "original": "Шкатулка с секретом",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T00058",
+  "description": {
+    "definition": "소년이 고장 난 오르골 안으로 들어가 의인화된 부품들을 만나는 음악 단편 애니메이션이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.005.002",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "work_form",
+    "parent_relation": "is_a",
+    "allowed_roles": [
+      "medium"
+    ],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "작아진 소년은 오르골 내부를 하나의 세계처럼 탐험한다. 부품들은 서로 자신이 가장 중요하다고 주장하지만 하나가 멈추면 음악 전체가 무너진다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MM-UNSET-000027",
+      "row_version": 1
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-000938",
+      "card_id": "MM-MEDIA-005569",
+      "label_ko": "소유즈멀트필름 공식 영상",
+      "icon_key": "video",
+      "url": "https://www.youtube.com/watch?v=2wDESvyj1qo",
+      "description_ko": "",
+      "sort_order": 1,
+      "row_version": 1
+    }
+  ],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "소년이 고장 난 오르골 안으로 들어가 의인화된 부품들을 만나는 음악 단편 애니메이션이다.",
+    "links": [
+      {
+        "id": "MM-UNSET-000027",
+        "title": "의인화",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "오르골 부품들이 사람의 성격과 목소리를 부여받는다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "오르골의 톱니와 망치, 태엽 같은 부품은 사람의 모습과 목소리를 얻는다. 기계의 작동을 노래와 인물 관계로 바꾸어, 보이지 않던 내부 구조를 모험의 무대로 만든다.\n\n부품들이 자신의 공로를 앞세울수록 서로 의존한다는 사실이 드러난다. 소년의 탐험과 오르골의 혼란이 연결되면서 기능의 차이와 협력의 필요성을 우화적으로 설명한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "오르골의 톱니와 망치, 태엽 같은 부품은 사람의 모습과 목소리를 얻는다. 기계의 작동을 노래와 인물 관계로 바꾸어, 보이지 않던 내부 구조를 모험의 무대로 만든다.\n\n부품들이 자신의 공로를 앞세울수록 서로 의존한다는 사실이 드러난다. 소년의 탐험과 오르골의 혼란이 연결되면서 기능의 차이와 협력의 필요성을 우화적으로 설명한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

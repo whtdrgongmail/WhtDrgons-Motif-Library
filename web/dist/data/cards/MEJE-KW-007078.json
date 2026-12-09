@@ -28,11 +28,19 @@
     "row_version": 1
   },
   "applied_tags": [],
-  "related_media": [],
+  "related_media": [
+    {
+      "media_tag_id": "ML-T00091",
+      "work_card_id": "MM-MEDIA-003986",
+      "description_ko": "지배자가 마력을 잃으면서 부하들과의 권력 관계가 역전되고 그 상실을 되돌리는 일이 갈등의 중심이 된다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    }
+  ],
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
     "definition": "강한 능력을 가진 인물이 오랫동안 또는 영구적으로 그 힘을 잃는 전개.",
     "links": [
       {
@@ -74,6 +82,16 @@
         "strength": 3,
         "wiki": true,
         "work": false
+      },
+      {
+        "id": "MM-MEDIA-003986",
+        "title": "다크폴",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "지배자가 마력을 잃으면서 부하들과의 권력 관계가 역전되고 그 상실을 되돌리는 일이 갈등의 중심이 된다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
       }
     ]
   },

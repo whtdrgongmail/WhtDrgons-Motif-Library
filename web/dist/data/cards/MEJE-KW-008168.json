@@ -28,11 +28,26 @@
     "row_version": 1
   },
   "applied_tags": [],
-  "related_media": [],
+  "related_media": [
+    {
+      "media_tag_id": "ML-T02504",
+      "work_card_id": "MM-MEDIA-005817",
+      "description_ko": "안전 유지의 명분 아래 신분을 나누고 가족과 사랑을 금지하는 공중도시 체제가 중심 갈등을 이룬다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T00058",
+      "work_card_id": "MM-MEDIA-005991",
+      "description_ko": "특권 도시가 외부 노동자와 오염의 부담을 유지하는 억압적 사회 구조가 중심이다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    }
+  ],
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
     "definition": "개인의 자유가 억압되고 사회 문제가 제도와 일상에 깊게 스며든 허구의 사회.",
     "links": [
       {
@@ -134,6 +149,26 @@
         "strength": 3,
         "wiki": true,
         "work": false
+      },
+      {
+        "id": "MM-MEDIA-005817",
+        "title": "영롱: 인카네이션",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "안전 유지의 명분 아래 신분을 나누고 가족과 사랑을 금지하는 공중도시 체제가 중심 갈등을 이룬다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-005991",
+        "title": "원더풀 데이즈",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "특권 도시가 외부 노동자와 오염의 부담을 유지하는 억압적 사회 구조가 중심이다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
       }
     ]
   },

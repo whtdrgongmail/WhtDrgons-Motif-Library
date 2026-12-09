@@ -1,0 +1,74 @@
+{
+  "id": "MM-MEDIA-004639",
+  "kind": "work",
+  "title": "어 나이츠 퀘스트",
+  "original": "A Knight's Quest",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "브레토니아의 젊은 기사가 모험을 통해 명성과 책임을 쌓는 워해머 판타지 계열 게시판 퀘스트다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "참가자는 한 기사의 선택에 관여하며 그가 어떤 전설을 남길지 결정한다. 적을 이기는 능력과 땅·사람들을 지킬 의무가 함께 요구된다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-010605",
+      "row_version": 1
+    }
+  ],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "브레토니아의 젊은 기사가 모험을 통해 명성과 책임을 쌓는 워해머 판타지 계열 게시판 퀘스트다.",
+    "links": [
+      {
+        "id": "MEJE-KW-010605",
+        "title": "게시판 참여형 이야기",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "독자가 기사의 모험과 가문에 관한 선택을 제안하고 진행자가 판정하여 이야기를 잇는다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "갬버트 램버트의 기사 생활을 따라 용기와 명예가 실제 행동에서 시험받는 과정을 다룬다. 인물의 명성은 전투만이 아니라 그가 맺는 관계와 보호하는 대상에 의해 형성된다.\n\n후속 작품은 아들의 모험으로 중심인물을 바꾼다. 따라서 한 인물의 생애와 가문의 이어지는 이야기를 구별하면서도 선행 선택이 남긴 유산을 함께 이해할 수 있다.",
+    "sections": [
+      [
+        "상세 설명",
+        "갬버트 램버트의 기사 생활을 따라 용기와 명예가 실제 행동에서 시험받는 과정을 다룬다. 인물의 명성은 전투만이 아니라 그가 맺는 관계와 보호하는 대상에 의해 형성된다.\n\n후속 작품은 아들의 모험으로 중심인물을 바꾼다. 따라서 한 인물의 생애와 가문의 이어지는 이야기를 구별하면서도 선행 선택이 남긴 유산을 함께 이해할 수 있다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

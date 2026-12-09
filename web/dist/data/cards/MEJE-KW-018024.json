@@ -28,13 +28,33 @@
     "row_version": 2
   },
   "applied_tags": [],
-  "related_media": [],
+  "related_media": [
+    {
+      "media_tag_id": "ML-T00091",
+      "work_card_id": "MM-MEDIA-003979",
+      "description_ko": "손님이 괴식을 먹으면 단순 포만감 외에 능력·성장 효과를 얻는 설정이 식당의 방문 목적이 된다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    }
+  ],
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
     "definition": "음식을 먹으면 체력 회복 외에 능력치 상승이나 특별한 이점을 얻는 규칙이다.",
-    "links": []
+    "links": [
+      {
+        "id": "MM-MEDIA-003979",
+        "title": "괴식식당",
+        "kind": "backlink",
+        "label": "이 카드를 언급한 글 읽기",
+        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
+        "strength": 4,
+        "wiki": true,
+        "work": true,
+        "case_reason": "손님이 괴식을 먹으면 단순 포만감 외에 능력·성장 효과를 얻는 설정이 식당의 방문 목적이 된다."
+      }
+    ]
   },
   "longform_article": {
     "text": "먹으면 회복 외에도 능력치나 특수 효과를 얻는 음식이다. 식재료를 모으고 요리하는 행동이 이후의 전투와 탐색을 준비하는 과정이 된다.\n\n효과가 일시적인지 영구적인지에 따라 소비 시점의 가치가 달라진다. 단순한 허기 해소와 체력 복구보다 추가적인 성능 변화가 있어야 한다.",

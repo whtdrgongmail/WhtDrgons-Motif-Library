@@ -28,11 +28,19 @@
     "row_version": 1
   },
   "applied_tags": [],
-  "related_media": [],
+  "related_media": [
+    {
+      "media_tag_id": "ML-T00058",
+      "work_card_id": "MM-MEDIA-005569",
+      "description_ko": "오르골 부품들이 사람의 성격과 목소리를 부여받는다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    }
+  ],
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
     "definition": "사람이 아닌 존재나 사물에 사람의 말·감정·의도·사회적 역할을 부여하는 표현이다.",
     "links": [
       {
@@ -266,14 +274,14 @@
         "work": false
       },
       {
-        "id": "MEJE-KW-010614",
-        "title": "사악한 꽃",
-        "kind": "backlink",
-        "label": "이 카드를 언급한 글 읽기",
-        "reason": "목적 카드의 본문이 현재 카드를 참조합니다.",
-        "strength": 3,
-        "wiki": true,
-        "work": false
+        "id": "MM-MEDIA-005569",
+        "title": "비밀이 있는 상자",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "오르골 부품들이 사람의 성격과 목소리를 부여받는다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
       }
     ]
   },

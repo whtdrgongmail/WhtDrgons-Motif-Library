@@ -1,0 +1,74 @@
+{
+  "id": "MM-MEDIA-004619",
+  "kind": "work",
+  "title": "어드벤처링 파티",
+  "original": "Adventuring Party",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "새로 활동을 시작한 모험가들이 길드의 의뢰를 수행하며 지역 사회와 갈등에 관여하는 판타지 게시판 역할극이다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "첫 본격 임무에 나선 모험가 일행을 함께 움직이는 이야기다. 길드의 계약은 보물찾기나 도적 토벌뿐 아니라 지역 권력자들의 분쟁에도 이들을 끌어들인다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-023294",
+      "row_version": 1
+    }
+  ],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "새로 활동을 시작한 모험가들이 길드의 의뢰를 수행하며 지역 사회와 갈등에 관여하는 판타지 게시판 역할극이다.",
+    "links": [
+      {
+        "id": "MEJE-KW-023294",
+        "title": "게시글을 주고받으며 진행하는 역할놀이",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "길드 계약을 맡은 모험가들의 선택과 결과를 게시글로 이어 가며 공동 모험을 구성한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "모험가 길드는 훈련과 의뢰를 제공하며, 구성원에게 사회적 자격을 부여한다. 그러나 그 자격의 효력은 지역마다 달라서 길드원이라는 이유만으로 어디에서나 보호받는 것은 아니다.\n\n계약 수행 중 허용되는 행동과 무분별한 약탈 사이의 경계가 중요하다. 일행은 싸울 능력뿐 아니라 누가 의뢰했는지, 그 지역에서 계약이 어떤 권한을 주는지를 판단해야 한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "모험가 길드는 훈련과 의뢰를 제공하며, 구성원에게 사회적 자격을 부여한다. 그러나 그 자격의 효력은 지역마다 달라서 길드원이라는 이유만으로 어디에서나 보호받는 것은 아니다.\n\n계약 수행 중 허용되는 행동과 무분별한 약탈 사이의 경계가 중요하다. 일행은 싸울 능력뿐 아니라 누가 의뢰했는지, 그 지역에서 계약이 어떤 권한을 주는지를 판단해야 한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

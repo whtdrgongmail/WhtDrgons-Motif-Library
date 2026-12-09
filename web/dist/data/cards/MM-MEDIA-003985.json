@@ -1,0 +1,85 @@
+{
+  "id": "MM-MEDIA-003985",
+  "kind": "work",
+  "title": "다크 에어",
+  "original": "Dark Air",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02502",
+  "description": {
+    "definition": "마법의 원천이 사라진 세계에서 힘을 유지한 소년과 권력을 독점한 마법사가 대립하는 판타지 만화다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.012.002",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "production_culture",
+    "parent_relation": "is_a",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "대부분의 마법사가 능력을 잃은 뒤에도 마법을 쓸 수 있는 소년이 동료들과 함께 자신을 추격하는 세력에 맞선다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-000703",
+      "row_version": 1
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-000864",
+      "card_id": "MM-MEDIA-003985",
+      "label_ko": "리디 단행본 소개",
+      "icon_key": "book",
+      "url": "https://ridibooks.com/books/297002935",
+      "description_ko": "",
+      "sort_order": 1,
+      "row_version": 1
+    }
+  ],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "마법의 원천이 사라진 세계에서 힘을 유지한 소년과 권력을 독점한 마법사가 대립하는 판타지 만화다.",
+    "links": [
+      {
+        "id": "MEJE-KW-000703",
+        "title": "세계에서 마법이 사라지기",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "개인 한 명의 무력화가 아니라 세계에서 마법이 쇠퇴하는 상황 속에 주인공만 예외로 남는다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "블루에어의 변화는 세계 전체의 능력 분포를 바꾼다. 힘을 잃은 다수와 예외적으로 힘을 유지한 인물 사이의 차이가 정치적인 우위를 만들고, 같은 예외에 속하는 멜로즈는 그 독점을 위협하는 존재가 된다.\n\n동료들은 검술과 음악 등 서로 다른 방식으로 일행을 돕는다. 마법을 잃은 원인을 추적하는 의문과 추격자들에게서 살아남아야 하는 모험이 함께 이어지므로, 세계의 변화와 개인의 성장 과정이 분리되지 않는다.",
+    "sections": [
+      [
+        "상세 설명",
+        "블루에어의 변화는 세계 전체의 능력 분포를 바꾼다. 힘을 잃은 다수와 예외적으로 힘을 유지한 인물 사이의 차이가 정치적인 우위를 만들고, 같은 예외에 속하는 멜로즈는 그 독점을 위협하는 존재가 된다.\n\n동료들은 검술과 음악 등 서로 다른 방식으로 일행을 돕는다. 마법을 잃은 원인을 추적하는 의문과 추격자들에게서 살아남아야 하는 모험이 함께 이어지므로, 세계의 변화와 개인의 성장 과정이 분리되지 않는다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

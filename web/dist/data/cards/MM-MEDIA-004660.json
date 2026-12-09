@@ -1,0 +1,74 @@
+{
+  "id": "MM-MEDIA-004660",
+  "kind": "work",
+  "title": "아포테오시스 퀘스트",
+  "original": "Apotheosis Quest",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "신이 된 허수아비가 신도를 모으고 다른 신들과 관계를 맺는 과정을 투표로 진행하는 게시판 퀘스트다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "독자는 갓 태어난 신의 행동을 선택한다. 신앙으로 힘을 얻기 때문에 사람들을 보호하는 일과 자기 세력을 키우는 일이 긴밀히 연결된다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-010605",
+      "row_version": 1
+    }
+  ],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "신이 된 허수아비가 신도를 모으고 다른 신들과 관계를 맺는 과정을 투표로 진행하는 게시판 퀘스트다.",
+    "links": [
+      {
+        "id": "MEJE-KW-010605",
+        "title": "게시판 참여형 이야기",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "독자들의 제안과 선택이 허수아비 신의 신앙 확산과 행동 방향을 결정한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "큰 신의 죽음 뒤에 생긴 작은 신들 가운데 삼하인이 중심인물이다. 새로운 신은 신도를 확보해야 존재와 영향력을 강화할 수 있으며 다른 신과의 동맹 또는 충돌을 피할 수 없다.\n\n독자의 제안과 투표는 신의 행동뿐 아니라 성장 방향에 관여한다. 여러 신을 각기 맡는 공동 역할극과 달리 한 신의 선택을 공동으로 결정하는 형식이다.",
+    "sections": [
+      [
+        "상세 설명",
+        "큰 신의 죽음 뒤에 생긴 작은 신들 가운데 삼하인이 중심인물이다. 새로운 신은 신도를 확보해야 존재와 영향력을 강화할 수 있으며 다른 신과의 동맹 또는 충돌을 피할 수 없다.\n\n독자의 제안과 투표는 신의 행동뿐 아니라 성장 방향에 관여한다. 여러 신을 각기 맡는 공동 역할극과 달리 한 신의 선택을 공동으로 결정하는 형식이다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

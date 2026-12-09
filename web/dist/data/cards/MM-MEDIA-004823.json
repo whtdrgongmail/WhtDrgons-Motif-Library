@@ -1,0 +1,74 @@
+{
+  "id": "MM-MEDIA-004823",
+  "kind": "work",
+  "title": "두프퀘스트",
+  "original": "DoofQuest",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "악당들이 승리한 세계에서 두펀슈머츠의 국가와 개인 행동을 독자들이 운영하는 게시판 퀘스트다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "승리한 악당이 자기 나라를 다스리고 주변 악당들과 협상하거나 싸우는 결정을 함께 고른다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-010605",
+      "row_version": 1
+    }
+  ],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "악당들이 승리한 세계에서 두펀슈머츠의 국가와 개인 행동을 독자들이 운영하는 게시판 퀘스트다.",
+    "links": [
+      {
+        "id": "MEJE-KW-010605",
+        "title": "게시판 참여형 이야기",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "독자들이 매 차례 두파니아의 국가 행동과 두펀슈머츠 일행의 개인 행동을 투표로 정한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "두파니아의 지배자는 이미 권력을 얻은 두펀슈머츠다. 목표는 영웅에게 이기는 한 번의 사건을 넘어 그 권력을 유지하고 확장하는 일로 바뀐다.\n\n국가 단위의 정책과 지도자·주요 인물의 개인 행동을 나누어 선택한다. 통치의 큰 방향과 개별 임무가 서로 영향을 주며 다른 악당들의 이해관계도 함께 고려해야 한다.",
+    "sections": [
+      [
+        "상세 설명",
+        "두파니아의 지배자는 이미 권력을 얻은 두펀슈머츠다. 목표는 영웅에게 이기는 한 번의 사건을 넘어 그 권력을 유지하고 확장하는 일로 바뀐다.\n\n국가 단위의 정책과 지도자·주요 인물의 개인 행동을 나누어 선택한다. 통치의 큰 방향과 개별 임무가 서로 영향을 주며 다른 악당들의 이해관계도 함께 고려해야 한다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

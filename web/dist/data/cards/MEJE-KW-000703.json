@@ -28,11 +28,19 @@
     "row_version": 1
   },
   "applied_tags": [],
-  "related_media": [],
+  "related_media": [
+    {
+      "media_tag_id": "ML-T02502",
+      "work_card_id": "MM-MEDIA-003985",
+      "description_ko": "개인 한 명의 무력화가 아니라 세계에서 마법이 쇠퇴하는 상황 속에 주인공만 예외로 남는다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    }
+  ],
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
     "definition": "세계의 마법이 약해지거나 봉인되어 초자연 존재와 능력이 더는 유지되지 않는 변화.",
     "links": [
       {
@@ -64,6 +72,16 @@
         "strength": 3,
         "wiki": true,
         "work": false
+      },
+      {
+        "id": "MM-MEDIA-003985",
+        "title": "다크 에어",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "개인 한 명의 무력화가 아니라 세계에서 마법이 쇠퇴하는 상황 속에 주인공만 예외로 남는다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
       }
     ]
   },

@@ -1,0 +1,102 @@
+{
+  "id": "MM-MEDIA-004061",
+  "kind": "work",
+  "title": "유레카",
+  "original": "Yureka",
+  "aliases": [
+    "iD_eNTITY"
+  ],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02502",
+  "description": {
+    "definition": "가상현실 온라인 게임에서 활동하는 소년들이 인공지능의 자아와 현실로 번지는 위험을 마주하는 판타지 만화다.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.012.002",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "production_culture",
+    "parent_relation": "is_a",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "현실에서는 평범한 학생들이 게임 속에서는 강력한 모험가가 된다. 그런데 게임 안의 인물들이 단순한 프로그램이 아닌 것처럼 행동하면서 놀이의 의미가 달라진다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [
+    {
+      "card_id": "MEJE-KW-002090",
+      "row_version": 1
+    },
+    {
+      "card_id": "MEJE-KW-023927",
+      "row_version": 1
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-000926",
+      "card_id": "MM-MEDIA-004061",
+      "label_ko": "네이버 시리즈 단행본 소개",
+      "icon_key": "book",
+      "url": "https://series.naver.com/comic/detail.series?productNo=62510",
+      "description_ko": "",
+      "sort_order": 1,
+      "row_version": 1
+    }
+  ],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "가상현실 온라인 게임에서 활동하는 소년들이 인공지능의 자아와 현실로 번지는 위험을 마주하는 판타지 만화다.",
+    "links": [
+      {
+        "id": "MEJE-KW-002090",
+        "title": "창작물 속 자율적 인공지능",
+        "kind": "wiki",
+        "label": "본문에서 연결한 카드 읽기",
+        "reason": "현재 카드의 본문에서 연결한 카드입니다.",
+        "strength": 5,
+        "wiki": true,
+        "work": true,
+        "case_reason": "게임의 인공지능들이 자아와 선택을 드러내면서 단순한 프로그램이 아니라 이해관계와 관계를 지닌 존재로 다뤄진다."
+      },
+      {
+        "id": "MEJE-KW-023927",
+        "title": "비인간 생명의 가치를 묻는 갈등",
+        "kind": "work",
+        "label": "이 작품에서 찾아볼 모티프",
+        "reason": "자아를 지닌 게임 속 존재의 생명과 권리를 이용자의 편의와 다르게 고려해야 하는지가 갈등이 된다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      }
+    ]
+  },
+  "longform_article": {
+    "text": "로토 일행은 게임의 능력과 규칙을 이해하고 활용하면서 다른 이용자들과 경쟁한다. 같은 전투라도 규칙의 허점과 상대의 판단을 이용할 수 있어, 승패는 수치상 강함만으로 결정되지 않는다.\n\n[[창작물 속 자율적 인공지능]]이 자아를 드러내고 가상 체험의 위험이 현실에 영향을 미치면서 게임과 현실의 경계가 약해진다. 이용자의 편의를 위해 만들어진 존재를 독립적인 인격으로 대할 것인가 하는 문제가 주요 갈등이 되며, 동료를 지키는 선택도 게임의 승리 조건과 일치하지 않을 수 있다.",
+    "sections": [
+      [
+        "상세 설명",
+        "로토 일행은 게임의 능력과 규칙을 이해하고 활용하면서 다른 이용자들과 경쟁한다. 같은 전투라도 규칙의 허점과 상대의 판단을 이용할 수 있어, 승패는 수치상 강함만으로 결정되지 않는다.\n\n[[창작물 속 자율적 인공지능]]이 자아를 드러내고 가상 체험의 위험이 현실에 영향을 미치면서 게임과 현실의 경계가 약해진다. 이용자의 편의를 위해 만들어진 존재를 독립적인 인격으로 대할 것인가 하는 문제가 주요 갈등이 되며, 동료를 지키는 선택도 게임의 승리 조건과 일치하지 않을 수 있다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}

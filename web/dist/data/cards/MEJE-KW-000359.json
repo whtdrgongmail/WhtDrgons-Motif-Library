@@ -28,11 +28,54 @@
     "row_version": 1
   },
   "applied_tags": [],
-  "related_media": [],
+  "related_media": [
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-004614",
+      "description_ko": "동일한 인물군을 서로 다른 장르와 역사적 조건의 세계에 반복 배치하여 관계를 바꾼다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-004656",
+      "description_ko": "원작 에반게리온의 틀을 두고 새 인물들의 선택으로 관계와 사건을 다시 구성한다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-004762",
+      "description_ko": "유페미아의 학살을 막은 분기 이후 익숙한 인물들이 다른 폭력과 내전 조건에서 선택하게 한다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-004918",
+      "description_ko": "영화 9의 인물과 사건을 각기 다르게 이어 간 세계들이 존재하고 그 출신 인형들이 함께 만난다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-004940",
+      "description_ko": "제8함대와 원작 인물들의 생존 여부를 바꾸고 그 결과 새 동맹과 후속 역사를 구성한다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    },
+    {
+      "media_tag_id": "ML-T02492",
+      "work_card_id": "MM-MEDIA-005345",
+      "description_ko": "익숙한 각성 사건을 거치되 테일러의 능력을 지속적으로 새 힘을 얻는 형태로 바꾼다.",
+      "spoiler_level": "none",
+      "row_version": 1
+    }
+  ],
   "related_motifs": [],
   "references": [],
   "next_motif": {
-    "build": "v0.1.0+s1.c48540.e48540.t04048.r0350798.d52c4576e190248a9.u71a25b9a",
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
     "definition": "이미 아는 인물과 관계를 다른 역사나 규칙의 현실에 다시 놓아 비교하는 설정.",
     "links": [
       {
@@ -64,6 +107,66 @@
         "strength": 4,
         "wiki": true,
         "work": false
+      },
+      {
+        "id": "MM-MEDIA-004614",
+        "title": "어크로스 유니버시즈",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "동일한 인물군을 서로 다른 장르와 역사적 조건의 세계에 반복 배치하여 관계를 바꾼다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-004656",
+        "title": "안노 R 에반게리온",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "원작 에반게리온의 틀을 두고 새 인물들의 선택으로 관계와 사건을 다시 구성한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-004762",
+        "title": "코드 기아스: 피로 물든 대안",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "유페미아의 학살을 막은 분기 이후 익숙한 인물들이 다른 폭력과 내전 조건에서 선택하게 한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-004918",
+        "title": "프랙처드 웨이스트랜드",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "영화 9의 인물과 사건을 각기 다르게 이어 간 세계들이 존재하고 그 출신 인형들이 함께 만난다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-004940",
+        "title": "그로잉 업 컬런",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "제8함대와 원작 인물들의 생존 여부를 바꾸고 그 결과 새 동맹과 후속 역사를 구성한다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
+      },
+      {
+        "id": "MM-MEDIA-005345",
+        "title": "앨리버스",
+        "kind": "work",
+        "label": "어느 작품에서 볼까?",
+        "reason": "익숙한 각성 사건을 거치되 테일러의 능력을 지속적으로 새 힘을 얻는 형태로 바꾼다.",
+        "strength": 2,
+        "wiki": false,
+        "work": true
       }
     ]
   },

@@ -1,0 +1,58 @@
+{
+  "id": "MM-MEDIA-005410",
+  "kind": "work",
+  "title": "프라잉 해커스",
+  "original": "The Prying Hackers",
+  "aliases": [],
+  "tag_id": null,
+  "primary_tag_id": "ML-T02492",
+  "description": {
+    "definition": "결함 있는 SGRUB 세션을 해킹으로 고치면서 더 큰 혼란을 만드는 홈스턱 팬 역할극.",
+    "detail": "",
+    "usage": "",
+    "boundary": ""
+  },
+  "content_status": "defined",
+  "updated_at": "2026-12-09",
+  "row_version": 1,
+  "classification": {
+    "code": "02.006.004",
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "classification_semantics": {
+    "semantic_kind": "participation_mode",
+    "parent_relation": "contextual",
+    "allowed_roles": [],
+    "review_status": "provisional",
+    "row_version": 1
+  },
+  "easy_explanation": {
+    "easy_ko": "멸망을 피해 게임에 들어간 트롤들은 정상 작동에 필요한 요소가 빠지자 코드를 직접 바꾼다.",
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1
+  },
+  "applied_tags": [],
+  "related_media": [],
+  "related_motifs": [],
+  "references": [],
+  "next_motif": {
+    "build": "v0.1.0+s1.c50771.e50771.t04048.r0357894.d5f71c605ee5a0afe.u50c07d84",
+    "definition": "결함 있는 SGRUB 세션을 해킹으로 고치면서 더 큰 혼란을 만드는 홈스턱 팬 역할극.",
+    "links": []
+  },
+  "longform_article": {
+    "text": "유출된 게임 사본을 연결해 만든 세션에는 누락된 준비와 끊어진 연결이 남아 있다. 원래라면 실패해야 할 조건을 해커들이 코드 수정으로 우회하면서 진행의 가능성이 열린다.\n\n수정은 구원만 가져오지 않는다. 평범한 적을 강적 수준으로 바꾸거나 다른 시간선과 접촉하는 등 원래 규칙 밖의 결과가 늘어나며, 결함을 고친 행위가 새 위험의 원인이 된다.",
+    "sections": [
+      [
+        "상세 설명",
+        "유출된 게임 사본을 연결해 만든 세션에는 누락된 준비와 끊어진 연결이 남아 있다. 원래라면 실패해야 할 조건을 해커들이 코드 수정으로 우회하면서 진행의 가능성이 열린다.\n\n수정은 구원만 가져오지 않는다. 평범한 적을 강적 수준으로 바꾸거나 다른 시간선과 접촉하는 등 원래 규칙 밖의 결과가 늘어나며, 결함을 고친 행위가 새 위험의 원인이 된다."
+      ]
+    ],
+    "review_status": "reviewed",
+    "updated_at": "2026-12-09",
+    "row_version": 1,
+    "replaces_short_fields": false
+  }
+}
